@@ -1,8 +1,12 @@
-# Frozen candidate-selection policies for BlueSky-Gym
+# Risk-Energy-Based Joint Trajectory Optimization with Reinforcement Learning for Air Traffic Control
 
-This repository packages the two controllers in the final AI4REALNET competition report: single-aircraft R27 candidate-selection PPO and ten-aircraft R19-C joint candidate-selection PPO. It contains frozen weights, the official native environment, the required deterministic planning components, compact report evidence, and ten representative one-second native trajectories.
+This repository packages the two controllers in the final AI4REALNET competition report: single-agent (SA) candidate-selection PPO and ten-aircraft multi-agent (MA) joint candidate-selection PPO. It contains frozen weights, the official native environment, the required deterministic planning components, compact report evidence, and ten representative one-second native trajectories.
 
 The policies build obstacle-aware routes, search heading/speed candidates, qualify candidates with explicit risk and safety checks, and use a masked categorical PPO scorer to choose a candidate. The first ten seconds of the chosen plan are executed. No continuous policy refinement is used. Safety is measured by the official environment; the planner does not guarantee safe outcomes.
+
+**Authors:** Yuhui Zhai and Wencheng Bao  
+**Affiliation:** University of Illinois Urbana-Champaign (UIUC)  
+**Contact:** [yuhui3@illinois.edu](mailto:yuhui3@illinois.edu), [wbao5@illinois.edu](mailto:wbao5@illinois.edu)
 
 ## Installation
 
@@ -27,8 +31,8 @@ Evaluation is CPU based, with one numerical-library thread per process. The veri
 
 | Track | Selected policy | Optimized transitions | File |
 |---|---|---:|---|
-| SA | R27 categorical candidate-selection PPO | 4,096 | `models/sa_policy.pt` |
-| MA | R19-C categorical joint candidate-selection PPO | 5,120 | `models/ma_policy.pt` |
+| SA | Categorical candidate-selection PPO | 4,096 | `models/sa_policy.pt` |
+| MA | Categorical joint candidate-selection PPO | 5,120 | `models/ma_policy.pt` |
 
 ```text
 SA  5443e398454cfec8aba1b732850ab188420420b92939b00a45051efb11e1b85a
@@ -55,8 +59,6 @@ Canonical evaluation uses one continuing seed-42 generator stream per track. Onl
 ```bash
 python scripts/evaluate.py --kind sa --panel canonical --episodes 1000 --workers 4 --block-size 10 --out outputs/canonical_sa --resume
 python scripts/evaluate.py --kind ma --panel canonical --episodes 1000 --workers 4 --block-size 10 --out outputs/canonical_ma --resume
-python scripts/evaluate.py --kind sa --panel research --episodes 100 --workers 4 --out outputs/research_sa --resume
-python scripts/evaluate.py --kind ma --panel research --episodes 100 --workers 4 --out outputs/research_ma --resume
 ```
 
 The independent research panels use continuing official-generator streams **92812001 (SA)** and **87126001 (MA)**, rather than seed 42. Their generator states and fingerprints are written alongside each new run. They are independent of training; the SA panel informed R28's final system selection and is not an untouched post-selection holdout. Do not pool research and canonical results.
@@ -74,30 +76,62 @@ python scripts/collect_evaluation.py --roots outputs/canonical_ma --manifest out
 
 Collection reconciles native summaries, all nine official metrics and continuous one-second records. It includes per-aircraft/per-scenario tables, reference ratios, latency statistics, scene fingerprints, complete/missing episode lists, and duplicate/incomplete-attempt accounting. Pass multiple chronological `--roots` to reconcile preserved attempts from several output roots using the same stream manifest.
 
-## Verified report results
+## Completed canonical evaluation
 
-These are the frozen report snapshots, not a claim about the current state of any external evaluation process:
+The final evaluation covers **1,000/1,000 scenarios in each track**, with contiguous indices **0–999** and no missing scenarios. Each track uses the official continuing seed-42 stream, with every physical scene fingerprint verified. All failures, native timeouts and unfavorable initial configurations are retained. The MA continuation reused 80 completed scenarios and evaluated the remaining 920 without repeating completed scenarios.
 
-| Panel | Track | Complete scenarios | Arrivals | Safe arrivals | Timeouts |
-|---|---|---:|---:|---:|---:|
-| Independent research | SA | 100/100 | 99/100 | 81/100 | 1 |
-| Independent research | MA | 100/100 | 998/1,000 | 991/1,000 | 2 |
-| Canonical report cutoff | SA | 1,000/1,000 | 997/1,000 | 876/1,000 | 3 |
-| Canonical report cutoff | MA | **80/1,000, partial** | 793/800 | 788/800 | 7 |
+| Metric | SA | MA |
+|---|---:|---:|
+| Scenarios / controlled aircraft | 1,000 / 1,000 | 1,000 / 10,000 |
+| Arrivals | 997 (99.70%) | 9,953 (99.53%) |
+| Safe arrivals | 876 (87.60%) | 9,847 (98.47%) |
+| Native timeouts | 3 | 47 |
+| Separation events / aircraft | 0.1380 | 0.0082 |
+| Separation exposure (s / aircraft) | 5.2240 | 0.3598 |
+| Restricted-region events / aircraft | 0.0030 | 0.0066 |
+| Restricted-region exposure (s / aircraft) | 0.1700 | 0.3253 |
+| Sector exit events / aircraft | 0.0000 | 0.0013 |
+| Outside-sector exposure (s / aircraft) | 0.0000 | 0.0645 |
+| Flight time (s / aircraft) | 1,045.3590 | 958.8983 |
+| Native total reward / aircraft | -4.8940 | -0.1115 |
 
-Safe arrival requires arrival with zero separation, restricted-region and sector exposure. All unsuccessful flights remain in denominators. Canonical completed prefixes at the report cutoff were 1,000 SA and 49 MA; the 80 completed MA scenes were not simply the first 80 scenes. Exact IDs and fingerprints are supplied in `results/canonical_report_snapshot/`.
+Safe arrival requires goal capture without separation, restricted-region or sector exposure. All ten aircraft arrive safely in **922/1,000 MA scenarios**. SA has 94 initially separation-unsafe scenarios: 3,816 of 5,224 separation pair-seconds continue initial encounters until first clearance, and 1,408 develop later, including re-entries. MA has no initial separation violations; all 3,598 aircraft-pair seconds develop later. MA exposure counts both controlled members of each pair. Minimum observed separation, including initialization at one-second resolution, is **196.5 m SA / 989.9 m MA**.
 
-A later read-only MA canonical snapshot is stored separately in `results/canonical_followup/`. Its `coverage.json` records the exact UTC cutoff, completed IDs, contiguous prefix and missing scenarios. It does not replace the report's 80-scene cutoff. `summarize_results.py` also writes a separate `canonical_followup_summary.csv` and verifies its aggregates against that snapshot.
+Restricted-region exposure totals 170/3,253 aircraft-seconds (SA/MA). Initially invalid positions affect 1/27 aircraft and account for 99/2,507 seconds of contiguous initial occupancy. The remaining 71/746 seconds occur on other aircraft. SA has no sector exits; MA has 13 exit events and 645 aircraft-seconds outside the sector. These diagnostics reconcile exactly with native exposure totals.
 
-Research mean travel-time ratios are **1.2665 SA / 1.0934 MA**; mean decision times are **0.243 s / 0.691 s**. References are approximate original-origin/destination obstacle-aware geometric paths with native 5 km capture tolerance, maximum native airspeed and one-second rounding. They ignore turning, acceleration and traffic and are not certified lower bounds. Undefined references are excluded only from ratio summaries (99 SA and 996 MA valid aircraft), never from safety or completion metrics.
+### Travel efficiency
 
-Rebuild the report tables and numerical outcome claims:
+| Ratio statistic | SA | MA |
+|---|---:|---:|
+| Travel-time ratio: mean / median | 1.2195 / 1.1244 | 1.1161 / 1.0551 |
+| Travel-time ratio: P90 / P95 | 1.5285 / 1.7116 | 1.2696 / 1.4247 |
+| Distance-detour ratio: mean / median | 1.1621 / 1.0769 | 1.0825 / 1.0353 |
+| Distance-detour ratio: P90 / P95 | 1.3970 / 1.5421 | 1.1947 / 1.3183 |
+| Mean speed-related inflation factor | 1.0454 | 1.0283 |
+
+References are cached original-OD obstacle-aware geometric paths using the native 5 km capture tolerance, maximum airspeed and one-second clock. They ignore turning, acceleration and traffic and are **not certified lower bounds**. The ratios are `R_T=T/T_ref`, `R_D=L/L_ref` and `R_V=R_T/R_D`. Undefined references are excluded only from ratios: 2 SA and 44 MA aircraft, leaving 998 and 9,956 valid references. All aircraft remain in safety and completion metrics; nonarrival time ratios describe censored observed flight duration.
+
+### Computational latency
+
+| Decision latency | SA | MA |
+|---|---:|---:|
+| Recorded decisions | 104,998 | 138,299 |
+| Mean / median (s) | 0.234 / 0.225 | 1.100 / 1.285 |
+| P95 / P99 (s) | 0.406 / 0.508 | 1.830 / 1.907 |
+| Maximum (s) | 0.819 | 2.722 |
+| Decisions above 2 s | 0 | 479 (0.346%) |
+
+**Two seconds is a self-imposed computational target, not an official competition requirement.** These are parallel-load measurements, not real-time guarantees. The original search guards are unchanged; hardware and concurrent load can affect candidate sets. Initially unsafe configurations, finite-horizon prediction and limited candidate availability remain limitations. No guaranteed safety or superiority over other controllers is claimed.
+
+### Archived artifacts and reproducibility
+
+This README reflects the completed canonical evaluations and revised final report. The repository files `report/report.pdf`, `report/report.tex` and `results/canonical_report_snapshot/` still preserve the earlier report cutoff (80 MA scenarios). `results/canonical_followup/` is an intermediate snapshot with its own coverage record. **Those archived files have not been replaced by this README-only synchronization and must not be mistaken for the completed benchmark artifacts.** Historical research panels are separate and are not pooled into the results above.
 
 ```bash
 python scripts/summarize_results.py --out outputs/report_tables
 ```
 
-This recomputes nine-metric aggregates, cohort ratios, latency distributions, initial-condition exposure, all-ten-safe MA counts, minimum separation, PPO selection frequencies and the reported paired 5,000-resample bootstrap interval. It asserts agreement with the archived aggregate tables. Only the reported deterministic-planner comparison metrics are retained; no alternative controller or checkpoint is distributed. `report/report.pdf` and its LaTeX sources preserve the original report cutoff. Build the PDF, if a TeX distribution with IEEEtran/TikZ is installed, with `latexmk -pdf -cd report/report.tex`.
+This command summarizes the evidence currently archived in the repository; it does not yet regenerate the completed canonical statistics above from the full final records. The final four-page report and complete CSV evidence were delivered separately in the submission package. The archived LaTeX can be compiled with `latexmk -pdf -cd report/report.tex`.
 
 ## Demonstration videos
 
@@ -168,3 +202,4 @@ The pretrained models are included in the clone. Follow the installation instruc
 ## Attribution
 
 Official environment and competition specification: [TU Delft BlueSky-Gym](https://github.com/TUDelft-CNS-ATM/bluesky-gym/tree/AI4REAL-NET-Competition), [competition rules](https://github.com/TUDelft-CNS-ATM/bluesky-gym/blob/AI4REAL-NET-Competition/docs/competition/COMPETITION.md). The simulator is [BlueSky](https://github.com/TUDelft-CNS-ATM/bluesky). Upstream MIT notices are retained; see `LICENSE` and `THIRD_PARTY_NOTICES.md`. Dependency packages retain their own licenses.
+
