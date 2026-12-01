@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.cache/
+outputs/
+render_work/
+videos/
+training_runs/
+*.log
+*.tmp
+*.aux
+*.out
+*.fls
+*.fdb_latexmk
+.DS_Store
+Thumbs.db

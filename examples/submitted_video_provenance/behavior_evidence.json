@@ -1,0 +1,140 @@
+[
+  {
+    "track": "sa",
+    "episode": 40,
+    "windows": [],
+    "blocked_direct_routes": 1
+  },
+  {
+    "track": "sa",
+    "episode": 93,
+    "windows": [
+      {
+        "agent": "KL001",
+        "start_s": 158,
+        "end_s": 308,
+        "initial_TAS_mps": 150.2649355335828,
+        "final_TAS_mps": 153.4539836504062,
+        "TAS_range_mps": 17.393289981330867,
+        "heading_range_deg": 54.36053677699756
+      }
+    ],
+    "blocked_direct_routes": 0
+  },
+  {
+    "track": "sa",
+    "episode": 12,
+    "windows": [
+      {
+        "agent": "KL001",
+        "start_s": 560,
+        "end_s": 620,
+        "initial_TAS_mps": 133.26122469795013,
+        "final_TAS_mps": 112.37051250205052,
+        "TAS_range_mps": 20.89071219589961,
+        "heading_range_deg": 0.0
+      }
+    ],
+    "blocked_direct_routes": 1
+  },
+  {
+    "track": "sa",
+    "episode": 96,
+    "windows": [
+      {
+        "agent": "KL001",
+        "start_s": 177,
+        "end_s": 327,
+        "initial_TAS_mps": 146.36543779680795,
+        "final_TAS_mps": 165.5846750214427,
+        "TAS_range_mps": 27.863476870282625,
+        "heading_range_deg": 79.62595511039454
+      }
+    ],
+    "blocked_direct_routes": 0
+  },
+  {
+    "track": "sa",
+    "episode": 60,
+    "windows": [],
+    "blocked_direct_routes": 0
+  },
+  {
+    "track": "ma",
+    "episode": 36,
+    "windows": [
+      {
+        "agent": "KL001",
+        "start_s": 191,
+        "end_s": 341,
+        "initial_TAS_mps": 142.21359787681013,
+        "final_TAS_mps": 137.50157087027486,
+        "TAS_range_mps": 19.79159402678063,
+        "heading_range_deg": 40.534253319827364
+      },
+      {
+        "agent": "KL0010",
+        "start_s": 191,
+        "end_s": 341,
+        "initial_TAS_mps": 154.17639849216044,
+        "final_TAS_mps": 119.03667067397208,
+        "TAS_range_mps": 35.13972781818836,
+        "heading_range_deg": 133.7265248168805
+      }
+    ],
+    "blocked_direct_routes": 6
+  },
+  {
+    "track": "ma",
+    "episode": 40,
+    "windows": [],
+    "blocked_direct_routes": 10
+  },
+  {
+    "track": "ma",
+    "episode": 37,
+    "windows": [],
+    "blocked_direct_routes": 5,
+    "crossing": {
+      "lon": 4.323905486031718,
+      "lat": 51.855927466750344,
+      "native_nearest_times_s": {
+        "KL005": 680,
+        "KL006": 578
+      },
+      "passage_gap_s": 102,
+      "interpretation": "Observed staggered passage; no claim of learned ordering intent."
+    }
+  },
+  {
+    "track": "ma",
+    "episode": 8,
+    "windows": [
+      {
+        "agent": "KL006",
+        "start_s": 311,
+        "end_s": 461,
+        "initial_TAS_mps": 165.58467502143307,
+        "final_TAS_mps": 122.56463841182962,
+        "TAS_range_mps": 43.020036609613086,
+        "heading_range_deg": 3.6948373869454083
+      },
+      {
+        "agent": "KL008",
+        "start_s": 311,
+        "end_s": 461,
+        "initial_TAS_mps": 159.56739183045863,
+        "final_TAS_mps": 165.58467502142346,
+        "TAS_range_mps": 6.017283190984074,
+        "heading_range_deg": 32.616393610158696
+      }
+    ],
+    "blocked_direct_routes": 7
+  },
+  {
+    "track": "ma",
+    "episode": 20,
+    "windows": [],
+    "blocked_direct_routes": 8
+  }
+]

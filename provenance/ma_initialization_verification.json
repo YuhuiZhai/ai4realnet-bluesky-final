@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "kind": "ma",
+  "seed": 1901,
+  "tensors_compared": 14,
+  "exact_tensor_equality": true,
+  "original_initial_checkpoint_sha256": "01d67ce109e1f5e1b446826ce3d06110f4aaa80e3692ec71fc0dc4a862c983d2",
+  "scope": "Constructor only; no rollout, optimizer step or new saved checkpoint."
+}

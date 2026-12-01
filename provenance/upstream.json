@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/TUDelft-CNS-ATM/bluesky-gym",
+  "branch": "AI4REAL-NET-Competition",
+  "commit": "00930013219af4c17e509c3efc84a8becd0f3546",
+  "python": "3.12.3",
+  "native_files_unchanged": true
+}

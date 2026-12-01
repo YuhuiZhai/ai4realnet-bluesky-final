@@ -1,0 +1,352 @@
+{
+  "scene_sha256": "06e01ab394207c44c03130ad19dc235ae0ef7e685e08cc87db242bec97a4bf7c",
+  "model_sha256": "6b50244908b764ce53f113f0cf550d50686e9aa6dd5ac842e58d85d29a27a934",
+  "original_complete": true,
+  "packaged_complete": true,
+  "checks": {
+    "saved_pool_inference.npz": {
+      "actions": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "log_probs": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "values": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "entropy": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "residual": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "prior": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "probabilities": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "choice": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "counts": {
+        "same_shape": true,
+        "exact_equal": true
+      }
+    },
+    "prediction.npz": {
+      "x_0": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "x_1": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "x_2": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "x_3": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "x_4_path": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "x_4_heading": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "x_4_speed": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "x_4_dt": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "x_4_commands": {
+        "same_shape": true,
+        "exact_equal": true
+      }
+    },
+    "candidate_pools.npz": {
+      "global_state": {
+        "same_shape": true,
+        "exact_equal": true,
+        "compared_decisions": 100,
+        "equal_decisions": 100,
+        "initial_decision_equal": true
+      },
+      "candidates": {
+        "same_shape": true,
+        "exact_equal": false,
+        "compared_decisions": 100,
+        "equal_decisions": 99,
+        "initial_decision_equal": true
+      },
+      "mask": {
+        "same_shape": true,
+        "exact_equal": false,
+        "compared_decisions": 100,
+        "equal_decisions": 99,
+        "initial_decision_equal": true
+      },
+      "prior": {
+        "same_shape": true,
+        "exact_equal": false,
+        "compared_decisions": 100,
+        "equal_decisions": 99,
+        "initial_decision_equal": true
+      },
+      "actions": {
+        "same_shape": true,
+        "exact_equal": true,
+        "compared_decisions": 100,
+        "equal_decisions": 100,
+        "initial_decision_equal": true
+      }
+    }
+  },
+  "native_metrics_equal": true,
+  "native_metrics_original": {
+    "KL001": {
+      "total_reward": 0.7435593445232689,
+      "flight_time": 886.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    },
+    "KL002": {
+      "total_reward": 0.9154703903406878,
+      "flight_time": 754.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    },
+    "KL003": {
+      "total_reward": 0.9997191582650896,
+      "flight_time": 705.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    },
+    "KL004": {
+      "total_reward": 0.9674472235867739,
+      "flight_time": 830.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    },
+    "KL005": {
+      "total_reward": 0.9825315179243239,
+      "flight_time": 998.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    },
+    "KL006": {
+      "total_reward": 0.9954039637812833,
+      "flight_time": 581.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    },
+    "KL007": {
+      "total_reward": 0.8754088677821348,
+      "flight_time": 918.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    },
+    "KL008": {
+      "total_reward": 0.5531010217650134,
+      "flight_time": 820.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    },
+    "KL009": {
+      "total_reward": 0.49225001576513117,
+      "flight_time": 855.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    },
+    "KL0010": {
+      "total_reward": 0.8655406845562044,
+      "flight_time": 837.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    }
+  },
+  "native_metrics_packaged": {
+    "KL001": {
+      "total_reward": 0.7435593445232689,
+      "flight_time": 886.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    },
+    "KL002": {
+      "total_reward": 0.9154703903406878,
+      "flight_time": 754.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    },
+    "KL003": {
+      "total_reward": 0.9997191582650896,
+      "flight_time": 705.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    },
+    "KL004": {
+      "total_reward": 0.9674472235867739,
+      "flight_time": 830.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    },
+    "KL005": {
+      "total_reward": 0.9825315179243239,
+      "flight_time": 998.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    },
+    "KL006": {
+      "total_reward": 0.9954039637812833,
+      "flight_time": 581.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    },
+    "KL007": {
+      "total_reward": 0.8754088677821348,
+      "flight_time": 918.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    },
+    "KL008": {
+      "total_reward": 0.5531010217650134,
+      "flight_time": 820.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    },
+    "KL009": {
+      "total_reward": 0.49225001576513117,
+      "flight_time": 855.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    },
+    "KL0010": {
+      "total_reward": 0.8655406845562044,
+      "flight_time": 837.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    }
+  },
+  "native_trajectory_equal": true,
+  "no_external_research_imports": true,
+  "native_commands_equal": true,
+  "fixed_input_math_and_inference_passed": true,
+  "full_execution_equal": false,
+  "interpretation": "Exact fixed-input predictor/inference parity is required. Candidate search retains the original wall-clock guards; any execution differences are explicitly reported."
+}

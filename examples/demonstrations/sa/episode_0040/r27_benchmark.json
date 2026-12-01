@@ -1,0 +1,99 @@
+{
+  "key": "cb0bcc614c7a72bc6bbb701b4f59b90ce8e81ebafeb61428be5c376a590a294e",
+  "signature": {
+    "version": "r8_visibility_v1_original_od_native_capture_v1",
+    "scene_sha256": "158703104a30dd19c7860ca37fd37730e2179d3ca7d06d2662488f292ce2829d",
+    "capture_margin_m": 5000.0,
+    "sim_dt_s": 1.0,
+    "speed_controllable": true,
+    "speeds": {
+      "KL001": {
+        "nominal_speed_mps": 152.40357712476657,
+        "maximum_speed_mps": 165.5846750214427,
+        "maximum_cas_mps": 163.0,
+        "altitude_m": 350.0
+      }
+    },
+    "buffer_m": 0.0
+  },
+  "aircraft": {
+    "KL001": {
+      "agent": "KL001",
+      "status": "valid",
+      "benchmark_valid": true,
+      "original_start_ne_m": [
+        50356.04974687409,
+        81147.45476045852
+      ],
+      "original_goal_ne_m": [
+        31968.63221873593,
+        -85344.4861482012
+      ],
+      "direct_euclidean_od_distance_m": 167504.21938233892,
+      "direct_native_od_distance_m": 166243.44153617497,
+      "feasible_shortest_path_distance_m": 190331.00139918784,
+      "projected_shortest_path_distance_m": 191204.2309490477,
+      "reference_travel_time_s": 1150.0,
+      "reference_continuous_time_s": 1149.4481682833302,
+      "maximum_speed_reference_time_s": 1150.0,
+      "nominal_speed_reference_time_s": 1249.0,
+      "path_ne_m": [
+        [
+          50356.04974687409,
+          81147.45476045852
+        ],
+        [
+          44840.152528575105,
+          1334.1577160059505
+        ],
+        [
+          -301.355849083094,
+          -49058.01787397804
+        ],
+        [
+          28662.736308572432,
+          -81574.83433920983
+        ]
+      ],
+      "buffered_path_ne_m": [
+        [
+          50356.04974687409,
+          81147.45476045852
+        ],
+        [
+          57860.83847643236,
+          4867.362646468781
+        ],
+        [
+          -14974.572880180413,
+          -45855.1312472166
+        ],
+        [
+          -15220.769732084667,
+          -47333.816559377105
+        ],
+        [
+          28089.395642841788,
+          -82176.07860282692
+        ]
+      ],
+      "buffered_path_status": "valid",
+      "initial_inside_buffer": false,
+      "endpoint_native_goal_distance_m": 4999.989999996984,
+      "nominal_speed_mps": 152.40357712476657,
+      "maximum_speed_mps": 165.5846750214427,
+      "maximum_cas_mps": 163.0,
+      "altitude_m": 350.0
+    }
+  },
+  "graph_audit": {
+    "vertices": 23,
+    "edges": 75,
+    "buffer_m": 0.0,
+    "exact_free_space_vertices": true,
+    "rounded_vertices": false
+  },
+  "classification": "Approximate feasible point-mass path, NOT a certified mathematical lower bound",
+  "limitations": "Projected visibility optimization; sampled official capture region; ignores turning, acceleration, traffic and wind. Primary benchmark uses physical obstacles without navigation buffer.",
+  "construction_seconds": 0.37568949995329604
+}

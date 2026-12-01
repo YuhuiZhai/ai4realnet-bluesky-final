@@ -1,0 +1,25 @@
+[
+  {
+    "decision": 9,
+    "original": {
+      "time": 90.0,
+      "valid_count": 8,
+      "distinct_coarse_count": 72,
+      "extra_fine_checks": 6,
+      "generation_seconds": 1.5052091000252403,
+      "export_seconds": 0.14315009996062145,
+      "sampled_slot": 0,
+      "executed_slot": 0
+    },
+    "packaged": {
+      "time": 90.0,
+      "valid_count": 6,
+      "distinct_coarse_count": 72,
+      "extra_fine_checks": 4,
+      "generation_seconds": 1.816221899993252,
+      "export_seconds": 0.11627739999676123,
+      "sampled_slot": 0,
+      "executed_slot": 0
+    }
+  }
+]

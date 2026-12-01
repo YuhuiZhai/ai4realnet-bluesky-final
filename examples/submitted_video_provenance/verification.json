@@ -1,0 +1,249 @@
+{
+  "passed": true,
+  "individual_videos": [
+    {
+      "video": "research-source/final_competition_submission/videos/SA_01_scenario_0040.mp4",
+      "frames": 360,
+      "seconds": 18,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "full_decode_passed": true,
+      "sha256": "5f9bb00f0280a1f4eb726c74e9cc1bfd075cd00d5397f515836574730a8a7bf9"
+    },
+    {
+      "video": "research-source/final_competition_submission/videos/SA_02_scenario_0093.mp4",
+      "frames": 360,
+      "seconds": 18,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "full_decode_passed": true,
+      "sha256": "fef574cd72cc3091ffb65eb25d308ad7128b83f3e19289a7c090733bdd7fdf98"
+    },
+    {
+      "video": "research-source/final_competition_submission/videos/SA_03_scenario_0012.mp4",
+      "frames": 360,
+      "seconds": 18,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "full_decode_passed": true,
+      "sha256": "3a46f8a457f11684d67bf176093e66ddf038c52cccc24b4c6c9620e45feab3eb"
+    },
+    {
+      "video": "research-source/final_competition_submission/videos/SA_04_scenario_0096.mp4",
+      "frames": 360,
+      "seconds": 18,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "full_decode_passed": true,
+      "sha256": "810c40daf410faf2b35d8290f682345d99a429a2fae9d497f8a90b819f1d9863"
+    },
+    {
+      "video": "research-source/final_competition_submission/videos/SA_05_scenario_0060.mp4",
+      "frames": 360,
+      "seconds": 18,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "full_decode_passed": true,
+      "sha256": "df3d3a6eabccb407b3b527ecc8e2da842c46beef15bbc4ae90482acba05af72c"
+    },
+    {
+      "video": "research-source/final_competition_submission/videos/MA_01_scenario_0036.mp4",
+      "frames": 360,
+      "seconds": 18,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "full_decode_passed": true,
+      "sha256": "3517679a2a2fa0319e5c2d61358a4bd5fd15e3e5c3b65ef52fab8820fad43983"
+    },
+    {
+      "video": "research-source/final_competition_submission/videos/MA_02_scenario_0040.mp4",
+      "frames": 360,
+      "seconds": 18,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "full_decode_passed": true,
+      "sha256": "069f82aa1baa74b74f449b9d308ccf2f47093860a41f230798e5c7e928b28553"
+    },
+    {
+      "video": "research-source/final_competition_submission/videos/MA_03_scenario_0037.mp4",
+      "frames": 360,
+      "seconds": 18,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "full_decode_passed": true,
+      "sha256": "9c18e7978f1431307013b885cbcadbbb1c8c00c09876f4701f7e00d7c8ca9b78"
+    },
+    {
+      "video": "research-source/final_competition_submission/videos/MA_04_scenario_0008.mp4",
+      "frames": 360,
+      "seconds": 18,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "full_decode_passed": true,
+      "sha256": "3dde8f8279bfe5faeb5a67215c21d8a999ba14cce7f0a429d77b934ddb2a0d90"
+    },
+    {
+      "video": "research-source/final_competition_submission/videos/MA_05_scenario_0020.mp4",
+      "frames": 360,
+      "seconds": 18,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "full_decode_passed": true,
+      "sha256": "89388f4cd30ab8663dcf641111d488b25a8e4ae6c7f77fe0abedf9dc39a59bfd"
+    }
+  ],
+  "combined_videos": [
+    {
+      "video": "research-source/final_competition_submission/videos/SA_demonstration.mp4",
+      "frames": 1800,
+      "seconds": 90,
+      "distinct_scenarios": 5,
+      "decoded_frames_match_individual_clips": true,
+      "full_decode_passed": true,
+      "sha256": "42145a6a72e741c719dd78df78461dbdc33b8c7c29357c125e1a549f40a58eff"
+    },
+    {
+      "video": "research-source/final_competition_submission/videos/MA_demonstration.mp4",
+      "frames": 1800,
+      "seconds": 90,
+      "distinct_scenarios": 5,
+      "decoded_frames_match_individual_clips": true,
+      "full_decode_passed": true,
+      "sha256": "1415d289d2599131a22d10f4944e203b89d60be92fb130c1cd5625c8983dd15a"
+    }
+  ],
+  "source_code_verification": [
+    {
+      "scenario_id": "SA-92812001-0040",
+      "runtime_hash_matches": {
+        "controller_r27.py": true,
+        "environment_r27.py": true,
+        "policy_r27.py": true
+      }
+    },
+    {
+      "scenario_id": "SA-92812001-0093",
+      "runtime_hash_matches": {
+        "controller_r27.py": true,
+        "environment_r27.py": true,
+        "policy_r27.py": true
+      }
+    },
+    {
+      "scenario_id": "SA-92812001-0012",
+      "runtime_hash_matches": {
+        "controller_r27.py": true,
+        "environment_r27.py": true,
+        "policy_r27.py": true
+      }
+    },
+    {
+      "scenario_id": "SA-92812001-0096",
+      "runtime_hash_matches": {
+        "controller_r27.py": true,
+        "environment_r27.py": true,
+        "policy_r27.py": true
+      }
+    },
+    {
+      "scenario_id": "SA-92812001-0060",
+      "runtime_hash_matches": {
+        "controller_r27.py": true,
+        "environment_r27.py": true,
+        "policy_r27.py": true
+      }
+    },
+    {
+      "scenario_id": "MA-87126001-0036",
+      "runtime_hash_matches": {
+        "controller_r19.py": true,
+        "environment_r19.py": true,
+        "policy_r19.py": true,
+        "r19_boot.py": true
+      }
+    },
+    {
+      "scenario_id": "MA-87126001-0040",
+      "runtime_hash_matches": {
+        "controller_r19.py": true,
+        "environment_r19.py": true,
+        "policy_r19.py": true,
+        "r19_boot.py": true
+      }
+    },
+    {
+      "scenario_id": "MA-87126001-0037",
+      "runtime_hash_matches": {
+        "controller_r19.py": true,
+        "environment_r19.py": true,
+        "policy_r19.py": true,
+        "r19_boot.py": true
+      }
+    },
+    {
+      "scenario_id": "MA-87126001-0008",
+      "runtime_hash_matches": {
+        "controller_r19.py": true,
+        "environment_r19.py": true,
+        "policy_r19.py": true,
+        "r19_boot.py": true
+      }
+    },
+    {
+      "scenario_id": "MA-87126001-0020",
+      "runtime_hash_matches": {
+        "controller_r19.py": true,
+        "environment_r19.py": true,
+        "policy_r19.py": true,
+        "r19_boot.py": true
+      }
+    }
+  ],
+  "native_sampling_s": 1,
+  "no_new_simulations": true,
+  "no_controller_changes": true,
+  "all_frames_label_bounds_checked": true,
+  "all_timestamps_monotonic_native_seconds": true,
+  "safety_outcomes_match_native_records": true,
+  "constant_playback_mapping_verified": true,
+  "output_fps": 20,
+  "interaction_slowdown": false,
+  "all_nine_metrics_match_completed_official_aircraft_tables": true,
+  "timing_and_native_sources_unchanged_after_label_edit": true,
+  "visual_QA": {
+    "passed": true,
+    "decoded_frames_reviewed": "All ten scenario interaction frames; SA scripted map labels removed, MA labels use indices 1-10 throughout.",
+    "no_clipped_labels_or_legends": true
+  },
+  "delivery_aliases": [
+    {
+      "video_path": "research-source/final_competition_submission/videos/MA_demonstration_numeric_labels.mp4",
+      "identical_to": "research-source/final_competition_submission/videos/MA_demonstration.mp4",
+      "sha256": "1415d289d2599131a22d10f4944e203b89d60be92fb130c1cd5625c8983dd15a",
+      "aircraft_labels": "1-10; no KL prefix",
+      "fps": 20,
+      "seconds": 90,
+      "byte_identical_to_fully_decoded_video": true
+    }
+  ]
+}

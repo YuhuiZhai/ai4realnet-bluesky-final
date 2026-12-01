@@ -1,0 +1,55 @@
+\begin{figure}[!t]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (0,0) rectangle (8.65,4.55);
+\tikzset{cand/.style={draw=black!40,rounded corners=1.6pt,fill=black!2},stage/.style={draw=black!50,rounded corners=2pt,fill=black!3,align=center,font=\scriptsize,inner sep=3pt}}
+\node[font=\scriptsize\bfseries] at (4.3,4.36) {Safety-qualified trajectory alternatives (up to eight)};
+% Distinct trajectories, repeated ownship/second aircraft starts and goals.
+\foreach \x/\k in {.12/1,2.26/2,4.40/3,6.54/8}{
+ \begin{scope}[shift={(\x,2.95)}]
+  \draw[cand] (0,0) rectangle (1.98,1.16);
+  \ifnum\k=2
+   \draw[navgreen,line width=1pt,rounded corners=1.6pt] (0,0) rectangle (1.98,1.16);
+   \node[font=\scriptsize\bfseries,anchor=north,text=navgreen] at (.99,1.15) {Candidate \k};
+  \else
+   \node[font=\scriptsize,anchor=north] at (.99,1.15) {Candidate \k};
+  \fi
+  \begin{scope}[y=.76cm]
+  \fill[navblue] (.15,.31) circle (1.4pt);
+  \fill[warmorange] (.15,.79) circle (1.4pt);
+  \ifnum\k=1
+   \draw[navblue,methodarrow] (.15,.31)--(.85,.31)--(1.78,.64);
+   \draw[warmorange,methodarrow] (.15,.79)--(.82,.79)--(1.78,.87);
+  \else\ifnum\k=2
+   \draw[navblue,methodarrow] (.15,.31) .. controls (.61,.15) and (1.15,.18) .. (1.78,.64);
+   \draw[warmorange,methodarrow] (.15,.79) .. controls (.7,.72) and (1.23,.97) .. (1.78,.87);
+  \else\ifnum\k=3
+   \draw[navblue,methodarrow] (.15,.31) .. controls (.64,.42) and (1.3,.28) .. (1.78,.64);
+   \draw[warmorange,methodarrow] (.15,.79) .. controls (.7,.95) and (1.3,.76) .. (1.78,.87);
+  \else
+   \draw[navblue,methodarrow] (.15,.31)--(.42,.24)--(1.78,.64);
+   \draw[warmorange,methodarrow] (.15,.79)--(.56,.96)--(1.78,.87);
+  \fi\fi\fi
+  \end{scope}
+  \node[font=\scriptsize] at (.99,-.18) {$\phi_{\k}$};
+  \draw[methodarrow] (.99,-.30)--(.99,-.48);
+ \end{scope}
+}
+\node[font=\scriptsize,fill=white,inner sep=1pt] at (6.47,3.49) {$\cdots$};
+\node[stage,draw=navblue!70,fill=navblue!7,minimum width=8.12cm] (score) at (4.32,2.15) {Shared learned scorer $f_\theta(s_t,\phi_k)$ + energy prior $b_k$};
+\foreach \x/\val/\k in {1.11/.35/1,3.25/.85/2,5.39/.52/3,7.53/.20/8}{
+ \draw[methodarrow] (\x,1.96)--(\x,1.80);
+ \node[font=\scriptsize,fill=white,inner sep=.4pt] at (\x,1.72) {$z_{\k}$};
+ \draw[black!35] (\x-.72,1.27) rectangle (\x+.72,1.55);
+ \fill[navblue!55] (\x-.72,1.27) rectangle ({\x-.72+1.44*\val},1.55);
+}
+\draw[navgreen,line width=1.2pt,rounded corners=1pt] (2.45,1.20) rectangle (4.05,1.62);
+\node[font=\scriptsize,anchor=west] at (4.12,1.01) {Masked argmax at evaluation};
+\draw[methodarrow,navgreen] (3.25,1.20)--(3.25,.78);
+\node[stage,draw=navgreen,fill=navgreen!8,minimum width=4.15cm] at (3.25,.47) {Selected candidate 2: execute first 10 s};
+\node[font=\scriptsize,align=center] at (6.62,.47) {Replan at next\\decision};
+\end{tikzpicture}}
+\caption{Energy-informed candidate selection. The illustrated alternatives have distinct speed/heading plans; each is scored by the same learned function and its energy prior. Bars and the selected index are illustrative, not measured scores. In MA each candidate coordinates all aircraft (two shown); in SA it specifies only the ownship maneuver.}
+\label{fig:action}
+\end{figure}

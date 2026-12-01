@@ -1,0 +1,184 @@
+\documentclass[conference,10pt]{IEEEtran}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx,booktabs,array,tabularx}
+\usepackage{microtype}
+\usepackage{xcolor,tikz}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\definecolor{navblue}{RGB}{35,91,145}
+\definecolor{navgreen}{RGB}{35,119,100}
+\definecolor{riskred}{RGB}{174,55,54}
+\definecolor{warmorange}{RGB}{193,115,44}
+\tikzset{methodarrow/.style={-{Stealth[length=1.6mm]},line width=.65pt},
+  methodlabel/.style={font=\scriptsize,align=center},
+  methodsmall/.style={font=\tiny,align=center}}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\interdisplaylinepenalty=2500
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{7pt plus 2pt minus 2pt}
+\newcommand{\TODO}[1]{\textcolor{red!75!black}{\textbf{[TODO: #1]}}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\pos}[1]{\left[#1\right]_+}
+\title{Risk-Energy-Based Joint Trajectory Optimization\\with Reinforcement Learning for Air Traffic Control}
+\author{\IEEEauthorblockN{\TODO{Author names / team name}}
+\IEEEauthorblockA{\TODO{Affiliation and contact email}}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We combine obstacle-aware navigation, explicit risk-energy planning and proximal policy optimization (PPO) for air traffic control. A shared learned scorer selects one safety-screened trajectory candidate using an energy-informed categorical distribution. Single-agent (SA) planning generates ownship maneuvers against observed-motion traffic forecasts; multi-agent (MA) planning constructs joint alternatives by bounded sequential coordinate search. On independent 100-scenario panels from the unchanged official generator, SA achieves 99\% arrival and 81\% safe arrival; MA achieves 99.8\% arrival and 99.1\% safe arrival across 1,000 aircraft. Mean travel-time ratios are 1.2665 and 1.0934. Separately, the complete 1,000-scenario canonical SA benchmark yields 99.7\% arrival and 87.6\% safe arrival. On the SA research panel, the deterministic candidate planner attains the same aggregate safety, so these results do not establish an incremental safety benefit from PPO. Finite-horizon qualification and emergency fallback provide no formal safety guarantee.
+\end{abstract}
+\begin{IEEEkeywords}
+Air traffic control, reinforcement learning, trajectory optimization, risk energy.
+\end{IEEEkeywords}
+
+\section{Introduction}
+The controller learns to choose among explicit trajectory alternatives rather than directly learning aircraft commands. Geometry, motion prediction and safety-first search structure the action space; a learned residual can change the energy-ranked choice. The same categorical mechanism serves unilateral control amid scripted traffic and cooperative control of ten aircraft. Both submitted policies are frozen; neither applies learned continuous command refinement.
+
+\section{Problem Formulation and Environment}
+We use the unmodified BlueSky-Gym competition environment~\cite{competition}: SA controls one aircraft amid ten scripted intruders, whereas MA controls ten aircraft. The default generator requests five restricted polygons. Aircraft are A320s at the native fixed altitude. Goal capture is within 5 km, minimum separation is $D=9260$ m, and the episode limit is 3,000 s. Native physics and scoring use 1 s steps; heading and speed commands are issued every $\Delta=10$ s.
+
+At a decision, active aircraft $i$ has position $p_i\in\mathbb R^2$, heading $\psi_i$, true airspeed $v_i$ and goal region $G_i$. Static restrictions form $\mathcal O$ inside sector $\Omega$. We seek safe arrivals with low system flight time $\sum_iT_i$. Native acceleration, turn and speed limits remain active. SA forecasts scripted traffic at its observed current velocity without reading future routes; MA predicts all controlled aircraft jointly.
+
+\section{Risk-Energy-Based Candidate Generation}
+\input{figures/navigation_risk.tex}
+\subsection{Feasible-distance navigation}
+A visibility graph uses 600 m navigation clearance, mutually visible edges and sampled points in the native goal-capture region. Cached shortest-path distances define
+\begin{equation}
+V_i(p)=d_{\rm nav}(p,G_i)/(150\ {\rm m/s}).\label{eq:potential}
+\end{equation}
+This guides progress around obstacles even when Euclidean goal distance increases. Disconnected queries cannot qualify a terminal state as reachable and invoke fallback when no alternative qualifies. The potential is not a dynamically flyable-path certificate.
+
+\subsection{Prediction and risk energy}
+A candidate $c$ specifies heading/speed sequences: one ownship sequence in SA, a joint tuple in MA. The full planning horizons are $H=180$ s (SA) and $H=120$ s (MA). A native-order predictor integrates motion at 1 s resolution. Let $T_i^H$ and $p_i^H$ denote predicted active time and terminal position. The objective is
+\begin{equation}
+J_H(c)=\sum_i[T_i^H+V_i(p_i^H)]+C_o+C_a+C_b+C_m+C_T,
+\label{eq:objective}
+\end{equation}
+where captured aircraft contribute zero terminal potential. Signed obstacle clearance $d_i^o$ is positive outside; sector clearance $d_i^b$ is positive inside. With $[x]_+=\max(x,0)$, the cost-rate kernels are
+\begin{align}
+E_o(d)&=5[1-d/3000]_+,\notag\\
+E_a(d)&=10[1-(d-D)/(D/2)]_+,\notag\\
+E_b(d)&=[1-d/5000]_+.\label{eq:kernels}
+\end{align}
+The traffic coefficient is multiplier 5 times symmetric pair factor 2. Risk sensitivities and relative priorities are fixed at one, directional bias at zero. They are not learned.
+
+Let $I_i(\tau)$ indicate predicted activity and $\mathcal P$ contain unordered controlled pairs in MA or ownship--scripted pairs in SA. Proximity costs are $C_o=\sum_i\int_0^H I_iE_o(d_i^o)d\tau$, $C_b=\sum_i\int_0^H I_iE_b(d_i^b)d\tau$, and $C_a=\sum_{(i,j)\in\mathcal P}\int_0^HI_iI_jE_a(d_{ij})d\tau$. Mandatory penalties distinguish proximity from violations:
+\begin{align}
+P_o(d)&=50\mathbf1_{d<0}+50[-d/3000]_+^2,\notag\\
+P_a(d)&=50\mathbf1_{d<D}+50[1-d/D]_+^2\notag\\
+&\quad+10[1-d/11000]_+^2.\label{eq:mandatory}
+\end{align}
+$C_m$ integrates $P_o$ over active aircraft and $P_a$ over active pairs. All distances are metres. The implementation uses exact occupancy and conflict durations on predicted straight chords, midpoint obstacle/sector quadrature, and three-point Gauss--Legendre traffic quadrature. These cost approximations are distinct from native 1 s scoring and fine safety validation.
+
+SA has $C_T=0$. MA retains only the terminal sector-turning reserve
+\begin{equation}
+C_T=30\sum_i I_i(H)[1-d_i^b(H)/\ell_i]_+^2
+[-\hat v_i^H\!\cdot\hat n_i^b]_+,\label{eq:terminal}
+\end{equation}
+where $\ell_i=(v_i^H)^2/(g\tan25^\circ)+20v_i^H$ and $\hat n_i^b$ is the normalized inward clearance gradient. Terminal velocity comes from the last predicted chord. There is no added terminal obstacle or future-traffic soft penalty in either submitted configuration. Separately, a 60 s constant-velocity terminal conflict screen requires 11 km separation for still-active pairs.
+
+\subsection{Sequential joint search}
+Each aircraft's library contains navigation, field, maintain/accelerate/brake, heading-offset, combined, route/edge and carried-plan maneuvers. SA evaluates individual trajectories against traffic forecasts. MA starts with common and complementary joint designs, then changes one aircraft at a time while scoring every active pair. The search is heuristic, not exhaustive or globally optimal.
+\begin{table}[t]
+\caption{Bounded MA candidate construction.}
+\label{alg:joint}\centering\footnotesize
+\begin{tabularx}{\columnwidth}{@{}r@{\quad}>{\raggedright\arraybackslash}X@{}}
+\toprule
+1&Evaluate common maneuver combinations and complementary conflict-pair designs; retain a safety-first incumbent.\\
+2&Visit conflict-affected aircraft first, then remaining aircraft; test one aircraft's alternatives with the others fixed. Update the incumbent on improved rank.\\
+3&Retain a qualified carried plan under short commitment/hysteresis. Refine promising plans with native-order fine checks.\\
+4&Augment with a reverse-then-forward coordinate sweep, continuing to score complete joint trajectories.\\
+5&Collect distinct, qualified alternatives, retain the qualified incumbent, and export at most eight candidates.\\
+6&Use the existing safety-oriented fallback if no candidate qualifies.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+Ordinary search allows at most 256 evaluations and augmentation 64 more, subject to 1.65 s search and 1.78 s fine-validation stopping guards. A guard can return a shorter fallback. MA deduplicates predicted first-interval motion (0.5 m displacement and 0.05 degree/m/s resolution at 5 and 10 s), then diversifies a competitive shortlist of up to 64. SA deduplicates canonical float32 first commands rounded to five decimals. Distinct commands need not imply distinct motion after saturation.
+
+\section{Reinforcement Learning Policy}
+\subsection{Exact observations}
+\input{figures/observation.tex}
+The MA global state has $283=123+16(10)$ features. The 123-feature base contains ten aircraft slots of six entries (position, velocity, goal coordinates), ten activity flags, five obstacles' eight-direction support values, five obstacle flags, and eight sector support values: $60+10+40+5+8$. Sixteen padded auxiliary slots each contain speed, heading sine/cosine, feasible remaining distance, two previous actions, commitment duration, nearest separation, local traffic count and activity. At most ten slots are active; six are always padding under the default environment. Explicit remaining episode time and recent progress history are absent.
+
+Each MA candidate has $405=21+16(24)$ features. The 21 aggregate entries encode energy/gap, terminal/flight costs, five risk components, minimum separation and clearances, distance/progress, two terminal-cost components, turning/speed-adjusting fractions, incumbent/source indicators and energy rank. Each 24-entry aircraft block contains 21 populated entries: terminal position and goal offset (4), heading sine/cosine (2), speed (1), first commands (2), first-interval speed/heading change (2), distance/progress/remaining distance (3), clearances (2), presence/still-active flags (2), and maneuver-family indicators (3); three entries are reserved zeros. Inactive blocks are zero padded.
+
+SA uses $135=15+10(12)$ state features. Ownship entries are position (2), goal offset (2), speed, heading sine/cosine, feasible and Euclidean remaining distances, obstacle and sector clearances, previous commands (2), elapsed time and controlled flag. Nearest-first traffic slots contain relative position/velocity (4), speed, heading sine/cosine, distance, CPA distance/time, presence and controlled flag. Each candidate has 25 cost, clearance, progress, terminal-state, command and maneuver-type features. Fixed normalization, clipping to $[-10,10]$ and nonfinite sanitization are used. Candidate availability masks and energy priors are separate inputs; raw polygon vertices are not neural inputs.
+
+\subsection{Energy-informed categorical action}
+\input{figures/candidate_selection.tex}
+For available candidate $k$, descriptor $\phi_k$ and global state $s_t$, the shared scorer gives
+\begin{equation}
+z_k=b_k+f_\theta(s_t,\phi_k),\qquad
+\pi_\theta(k\mid s_t)=\frac{e^{z_k}}{\sum_{j\in\mathcal K_t}e^{z_j}}.
+\label{eq:categorical}
+\end{equation}
+The retained MA incumbent, or first qualified SA candidate, has prior $b_k=0.05$; alternatives have $b_k=-\operatorname{clip}([ (J_k-J_{\rm inc})/\sigma_J]_+,0,3)$. The gap references the original search incumbent, even if SA's fine screen rejects it. Here $\sigma_J=\max(10,\operatorname{median}|J-J_{\rm inc}|)$, using coarse-safe SA candidates or the competitive MA shortlist. Invalid slots have zero probability. Training samples; deployment uses masked argmax and executes the first 10 s of the selected plan. There is no continuous refinement.
+
+Both policies use a state MLP $d_s\to64\to64$, shared candidate encoder $d_c\to64$, and residual head $128\to64\to1$, with tanh hidden activations. The critic takes the state embedding, masked mean candidate embedding and valid-count/8 ($129\to64\to1$), with output scale 10. The residual output is zero initialized. State/candidate encoders are shared with the critic; the SA and MA policies have separate learned weights.
+
+\subsection{Qualification and fallback}
+Exported candidates satisfy coarse geometry, finite navigation and terminal-conflict checks. Fine validation uses 1 s native-order rollouts, sector containment and obstacle clearance exceeding 500 m plus chord reserve $(g\tan25^\circ+2.37)\delta t^2/8$. MA evaluates closest separation along each one-second relative chord; SA screens projected separation at one-second sample points against current-velocity traffic. Both require 11 km predicted separation. A single candidate is forced; an empty pool executes the original parameter-independent safety-first fallback. PPO cannot select a masked candidate. Fallback can violate safety constraints; these finite tests do not guarantee recursive feasibility or safety.
+
+\subsection{PPO objective and training reward}
+Clipped PPO~\cite{ppo} uses GAE~\cite{gae}, with stored candidate tensors, masks, sampled indices, old probabilities and values:
+\begin{equation}
+L^{\rm clip}=\mathbb E[\min(\rho_t\hat A_t,
+\operatorname{clip}(\rho_t,1-\epsilon,1+\epsilon)\hat A_t)],
+\label{eq:ppo}
+\end{equation}
+where $\rho_t=\pi_\theta(k_t\mid s_t)/\pi_{\theta_{\rm old}}(k_t\mid s_t)$ uses the same recorded candidate pool. Forced decisions contribute to critic targets, but not actor/entropy gradients. Both tracks use the realized-increment reward
+\begin{align}
+r_t={}&-0.01\Delta T_{\rm sys}-\Delta E_{\rm sep}-\Delta E_{\rm obs}
+-\Delta E_{\rm bnd}\notag\\
+&+2\Delta N_{\rm arr}-20N_{\rm nonarr}\mathbf1_{\rm end}
++0.99\Phi(s_{t+1})-\Phi(s_t),\label{eq:reward}
+\end{align}
+with $\Phi=-0.01\sum_i\min(d_{{\rm nav},i},400000)/165.584675$ and terminal $\Phi=0$. Native exposure counters supply $E$; thus MA separation penalizes both controlled members of a pair. Timeouts are terminal; ordinary rollout cuts bootstrap. This shaped reward differs from reported native reward.
+
+\section{Training and Evaluation Protocol}
+Both policies use Adam (learning rate $3\!\times\!10^{-4}$, epsilon $10^{-5}$), discount 0.99, GAE 0.95, PPO clip 0.2, six epochs, minibatches 128, entropy weight 0.01, value weight 0.5 and gradient-norm cap 0.5. Critic squared error is divided by 100; advantages normalize over multiple-choice transitions. SA uses eight workers with 64-step rollouts, seed 2701, and 4,096 optimized transitions (34 complete episodes, eight unfinished). MA uses two 128-step workers, seed 1901; 5,864 joint transitions and 39 complete episodes were collected, with the 5,120-transition checkpoint selected on two development scenarios. Training counts are environment decisions, not per-aircraft observations.
+
+The frozen policies are evaluated on separate 100-scenario research panels from the unchanged official generator; training, validation and research streams are distinct. All failures and timeouts remain in safety/completion denominators. The canonical benchmark is the first 1,000 episodes of seed 42, seeding only the first native reset~\cite{competition}. Its separately recorded completion status is stated below; research-panel results are not canonical scores.
+
+\section{Results}
+\begin{table}[t]
+\caption{Verified independent research panels. Events, exposure, flight time and native reward are means per controlled aircraft.}
+\label{tab:results}\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xrr@{}}
+\toprule Metric & SA & MA\\\midrule
+Scenarios / controlled aircraft &100 /100&100 /1,000\\
+Arrival rate (\%) &99.0&99.8\\
+Safe arrival rate (\%) &81.0&99.1\\
+Timeouts (aircraft)&1&2\\
+Separation events/aircraft&0.180&0.004\\
+Separation exposure (s/aircraft)&6.890&0.168\\
+Restricted events/aircraft&0.010&0.005\\
+Restricted exposure (s/aircraft)&0.220&0.299\\
+Sector exit events/aircraft&0&0\\
+Outside-sector exposure (s/aircraft)&0&0\\
+Flight time (s/aircraft)&1058.470&940.668\\
+Native total reward/aircraft&$-6.6463$&0.2043\\
+Mean travel-time ratio&1.2665&1.0934\\
+Mean decision latency (s)&0.243&0.691\\
+\bottomrule\end{tabularx}
+\end{table}
+Safe arrival means capture without separation, restricted or sector exposure. Native separation counts intruder-pair occupancy for each controlled aircraft: once per pair in SA, twice per controlled pair in MA. Overlapping restricted regions contribute one occupancy second per aircraft. Sixteen SA scenarios start with unsafe separation; 642 of 689 separation pair-seconds continue those initial encounters, and 47 develop later. All 22 restricted seconds occur in one initially invalid position, which also times out. In MA, 94/100 scenarios have all ten aircraft safely arrive; minimum separation is 6,950.9 m. Neither policy guarantees safety.
+
+Travel-time ratio $R_T=T/T_{\rm ref}$ uses a cached original-OD obstacle-aware reference with native 5 km capture tolerance, maximum native airspeed and the one-second clock. This approximate feasible geometric benchmark ignores turning, acceleration and traffic; it is not a certified lower bound. One SA and four MA undefined references are excluded only from ratios (denominators 99 and 996). All aircraft remain in native metrics. Mean distance ratios are 1.2043/1.0667 (SA/MA); P95 time ratios are 2.0016/1.3584.
+
+The deterministic SA candidate planner also yields 81 safe arrivals, 99 arrivals and identical exposure. PPO changes the incumbent choice on 14.78\% of decisions, but its mean flight-time difference is $-3.29$ s (paired 5,000-resample 95\% interval: $[-19.48,15.44]$). Incremental PPO safety or total-efficiency gains are therefore unestablished. The MA residual changes prior argmax on 3.73\% of decisions; this shows action authority, not a causal performance benefit.
+
+On 10,633 SA and 13,985 MA decisions, P99 latencies are 0.442/1.671 s and maxima 0.578/1.845 s; none exceeds 2 s. These are concurrent-load measurements, not real-time guarantees. Wall-clock search guards can change candidate sets under different loads.
+
+\input{canonical_status.tex}
+
+\section{Conclusion}
+Frozen categorical policies combine feasible navigation, explicit risk energy and learned candidate selection for unilateral and cooperative control. The complete canonical SA benchmark records 99.7\% arrival and 87.6\% safe arrival; the independent MA panel records 99.1\% safe arrival. Unsafe starts, empty candidate pools and finite-horizon prediction remain limitations; the evidence does not establish an incremental PPO safety advantage.
+
+\begin{thebibliography}{3}
+\bibitem{competition} TU Delft CNS/ATM, ``BlueSky-Gym air traffic control RL competition,'' competition specification, 2026. [Online]. Available: \url{https://github.com/TUDelft-CNS-ATM/bluesky-gym/blob/AI4REAL-NET-Competition/docs/competition/COMPETITION.md}
+\bibitem{ppo} J. Schulman, F. Wolski, P. Dhariwal, A. Radford, and O. Klimov, ``Proximal policy optimization algorithms,'' arXiv:1707.06347, 2017.
+\bibitem{gae} J. Schulman, P. Moritz, S. Levine, M. Jordan, and P. Abbeel, ``High-dimensional continuous control using generalized advantage estimation,'' in \emph{Proc. ICLR}, 2016.
+\end{thebibliography}
+\end{document}

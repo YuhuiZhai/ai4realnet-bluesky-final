@@ -1,0 +1,46 @@
+\begin{figure}[!t]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm, every node/.style={font=\scriptsize}]
+\path[use as bounding box] (0,0) rectangle (8.65,4.82);
+\draw[black!35,dashed,rounded corners=2pt] (.38,1.48) rectangle (8.26,4.48);
+\node[anchor=north east,text=black!65] at (8.24,4.45) {Sector boundary};
+\draw[<->,black!55] (3.01,2.48)--(3.01,1.48) node[pos=.68,right,fill=white,inner sep=1pt] {$d_i^b$};
+% own aircraft, position axes, heading measured from north
+\coordinate (P) at (2.55,2.55);
+\draw[black!45,methodarrow] (.7,1.75)--(1.32,1.75) node[right] {$x$};
+\draw[black!45,methodarrow] (.7,1.75)--(.7,2.35) node[above] {$y$ (N)};
+\draw[black!55,densely dashed] (P)--++(0,1.14);
+\draw[navblue,methodarrow,line width=1.2pt] (P)--++(.95,.86) node[above right] {$v_i$};
+\draw[navblue] ($(P)+(0,.66)$) arc[start angle=90,end angle=42,radius=.66];
+\node[text=navblue] at (2.91,3.27) {$\psi_i$};
+\begin{scope}[shift={(P)},rotate=42]
+\fill[navblue] (.23,0)--(-.18,.085)--(-.11,0)--(-.18,-.085)--cycle;
+\draw[navblue,line width=1.2pt] (-.05,-.17)--(-.05,.17);
+\end{scope}
+\node[anchor=north,text=navblue] at (2.06,2.39) {$p_i=(x_i,y_i)$};
+% traffic aircraft and separation
+\coordinate (Q) at (4.33,3.58);
+\fill[warmorange] (Q) circle (2.6pt);
+\draw[warmorange,methodarrow,line width=1pt] (Q)--++(.3,-.7);
+\node[anchor=south,text=warmorange] at (4.42,3.64) {Traffic $j$};
+\draw[<->,black!60] ($(P)+(.18,.12)$)--($(Q)+(-.11,-.1)$) node[pos=.57,above,sloped,fill=white,inner sep=1pt] {$d_{ij}$};
+% restricted geometry and route
+\fill[riskred!20] (5.02,1.94)--(6.03,1.75)--(6.46,2.56)--(5.93,3.06)--(5.05,2.88)--cycle;
+\draw[riskred] (5.02,1.94)--(6.03,1.75)--(6.46,2.56)--(5.93,3.06)--(5.05,2.88)--cycle;
+\node[align=center,text=riskred!80!black] at (5.7,2.42) {Restricted\\region};
+\draw[riskred,<->] (2.78,2.49)--(5.04,2.49) node[midway,below,fill=white,inner sep=1pt] {$d_i^o$};
+\fill[navgreen!12] (7.67,3.30) circle (.27);
+\draw[navgreen] (7.67,3.30) circle (.27);
+\node[text=navgreen,anchor=south] at (7.67,3.59) {Goal $G_i$};
+\draw[navgreen,dashed,line width=.9pt,methodarrow] (P)--(4.75,3.30)--(6.18,3.37)--(7.67,3.30);
+\node[fill=white,inner sep=1pt,text=navgreen] at (6.57,3.10) {$d_{\rm nav}$};
+% physical groups to global/candidate representation
+\draw[methodarrow] (4.3,1.48)--(4.3,1.24);
+\node[draw=navblue!70,fill=navblue!5,rounded corners=2pt,align=center,text width=4.02cm,inner sep=2.5pt] at (2.31,.87) {Aircraft features\\(10 controlled aircraft initially)};
+\node[draw=navblue!70,fill=navblue!5,rounded corners=2pt,align=center,text width=3.48cm,inner sep=2.5pt] at (6.39,.87) {16 padded auxiliary slots\\motion, commands, commitment, activity};
+\node[font=\scriptsize\bfseries] at (4.32,.29) {Encoded global state $s_t$: 283 features (MA)};
+\end{tikzpicture}}
+\caption{Physical interpretation of the observation (schematic). Traffic separation, obstacle/sector clearances and navigation progress summarize geometric relations; the MA encoder combines a 123-feature system/geometry encoding with $16\times10$ auxiliary features. The drawing is conceptual; exact padding is stated in the text.}
+\label{fig:obs}
+\end{figure}

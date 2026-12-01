@@ -1,0 +1,86 @@
+\begin{figure*}[t]
+\centering
+\begin{minipage}[t]{.325\textwidth}
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (0,0) rectangle (5.55,3.15);
+\node[font=\small\bfseries,anchor=west] at (.06,2.95) {(a) Global navigation};
+\fill[riskred!12] (1.91,.55) rectangle (3.46,2.20);
+\draw[riskred,densely dashed] (1.91,.55) rectangle (3.46,2.20);
+\fill[riskred!30] (2.08,.73) rectangle (3.29,2.03);
+\draw[riskred!85!black] (2.08,.73) rectangle (3.29,2.03);
+\node[methodlabel,text=riskred!80!black] at (2.685,1.38) {Restricted\\polygon};
+\coordinate (P) at (.42,1.18); \coordinate (G) at (5.10,1.36);
+\draw[riskred!75,densely dashed,methodarrow] (P)--(G);
+\draw[navblue!70,thin] (P)--(1.91,.55)--(3.46,.55)--(G);
+\draw[navblue!70,thin] (P)--(1.91,2.20)--(3.46,2.20)--(G);
+\draw[navgreen,line width=1.5pt,methodarrow] (P)--(1.91,2.20)--(3.46,2.20)--(G);
+\foreach \x/\y in {1.91/.55,3.46/.55,1.91/2.20,3.46/2.20}{\fill[navblue] (\x,\y) circle (1.35pt);}
+\fill[navblue] (P) circle (2.2pt); \fill[navgreen] (G) circle (2.2pt);
+\node[methodlabel,anchor=north] at (.42,1.10) {$p_i$};
+\node[methodlabel,anchor=north] at (5.10,1.28) {$G_i$};
+\node[methodlabel,text=navgreen,anchor=south] at (2.68,2.24) {Visibility path $d_{\rm nav}$};
+\node[methodsmall,text=riskred,anchor=west] at (.12,.30) {-- -- Direct (infeasible)};
+\node[methodsmall,anchor=east] at (5.42,.05) {Dashed box: planning buffer};
+\end{tikzpicture}}
+\end{minipage}\hfill
+\begin{minipage}[t]{.325\textwidth}
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (0,0) rectangle (5.55,3.15);
+\node[font=\small\bfseries,anchor=west] at (.06,2.95) {(b) Local risk evaluation};
+% A static obstacle and two illustrative synchronized paths.
+\fill[riskred!13] (3.73,.62) rectangle (4.97,2.27);
+\draw[riskred,dashed] (3.73,.62) rectangle (4.97,2.27);
+\fill[riskred!32] (3.91,.82) rectangle (4.79,2.07);
+\draw[riskred!80!black] (3.91,.82) rectangle (4.79,2.07);
+\node[methodsmall,text=riskred!80!black] at (4.35,1.44) {Restricted\\polygon};
+\coordinate (A) at (1.66,1.34); \coordinate (B) at (1.66,2.13);
+\fill[riskred!10] (B) circle (.57);
+\draw[riskred!65,dashed] (B) circle (.57);
+\draw[navblue,methodarrow,line width=1pt] (.38,.66) .. controls (.90,.95) and (1.29,1.17) .. (A) .. controls (2.10,1.54) and (2.70,1.88) .. (3.19,1.88);
+\draw[warmorange,methodarrow,line width=1pt] (.70,2.43) .. controls (1.10,2.39) and (1.40,2.26) .. (B) .. controls (2.35,1.92) and (2.85,1.06) .. (3.35,.40);
+\draw[<->,riskred,line width=.65pt] (A)--(B) node[midway,fill=white,inner sep=1.2pt,left=1pt,methodlabel] {$d_{ij}(\tau)$};
+\fill[navblue] (.38,.66) circle (1.8pt); \fill[warmorange] (.70,2.43) circle (1.8pt);
+\fill[navblue] (A) circle (2pt); \fill[warmorange] (B) circle (2pt);
+\node[methodlabel,text=navblue,anchor=north] at (.40,.61) {$i$};
+\node[methodlabel,text=warmorange,anchor=south] at (.70,2.45) {$j$};
+\draw[<->,riskred!85!black,line width=.6pt] (3.19,1.88)--(3.91,1.88) node[midway,above=1pt,methodsmall,fill=white,inner sep=1pt] {$d_i^o$};
+\fill[navblue] (3.19,1.88) circle (1.7pt);
+\node[methodsmall,anchor=west] at (.12,.13) {Equal-time separation; integrate risk along each path.};
+\end{tikzpicture}}
+\end{minipage}\hfill
+\begin{minipage}[t]{.325\textwidth}
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (0,0) rectangle (5.55,3.15);
+\node[font=\small\bfseries,anchor=west] at (.06,2.95) {(c) Restricted-region penalties};
+% x in km, y in cost units per second. Positive distance is outside.
+\begin{scope}[shift={(2.75,.48)},x=.72cm,y=.0185cm]
+\fill[riskred!8] (-3,0) rectangle (0,112);
+\foreach \y in {0,50,100}{\draw[black!14] (-3,\y)--(3,\y);\node[methodsmall,anchor=east] at (-3.06,\y) {\y};}
+\draw[black!75,->] (-3,0)--(3.18,0);
+\draw[black!75,->] (-3,0)--(-3,115);
+\draw[black!50,densely dashed] (0,0)--(0,112);
+\draw[navblue,line width=1pt] plot[domain=-3:3,samples=25] (\x,{5*(1-\x/3)});
+\draw[riskred,line width=1.1pt] plot[domain=-3:-.0001,samples=35] (\x,{50+50*(\x/3)^2});
+\draw[riskred,line width=1.1pt] (0,0)--(3,0);
+\draw[riskred,fill=white] (0,50) circle [radius=1.25pt];
+\fill[riskred] (0,0) circle [radius=1.25pt];
+\foreach \x in {-3,0,3}{\node[methodsmall,anchor=north] at (\x,-2) {\x};}
+\node[methodsmall,text=riskred,anchor=south] at (-1.5,104) {Inside};
+\node[methodsmall,anchor=south east] at (2.95,105) {Outside};
+\node[methodsmall,text=riskred,anchor=west] at (.18,68) {$P_o(d)$};
+\node[methodsmall,text=navblue,anchor=west] at (.18,18) {$E_o(d)$};
+\draw[navblue,thin] (.33,16)--(.75,3.75);
+\end{scope}
+\node[methodsmall,anchor=west] at (.02,2.67) {Cost rate};
+\node[methodsmall] at (2.75,.10) {Signed clearance $d$ (km)};
+\end{tikzpicture}}
+\end{minipage}
+\caption{Deterministic planning layer (schematic). (a) A buffered visibility graph guides navigation around static restricted regions. (b) The predictor evaluates simultaneous aircraft separation and restricted-region clearance along local trajectories. (c) The documented obstacle proximity and mandatory penalty kernels in Eqs.~\eqref{eq:kernels} and \eqref{eq:mandatory}; the mandatory penalty jumps upon entry. Curves illustrate cost rates, not integrated trajectory costs.}
+\label{fig:method}
+\end{figure*}

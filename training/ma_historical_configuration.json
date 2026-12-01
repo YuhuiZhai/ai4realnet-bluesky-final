@@ -1,0 +1,32 @@
+{
+  "utc": "2026-11-30T04:08:45.752351+00:00",
+  "started": "2026-11-30T03:40:34+00:00",
+  "train_stop": "2026-11-30T05:10:34+00:00",
+  "target": 20000,
+  "workers": 2,
+  "rollout_per_worker": 128,
+  "seed": 1901,
+  "streams": [
+    70199001,
+    70209001
+  ],
+  "learning_rate": 0.0003,
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "clip": 0.2,
+  "entropy": 0.01,
+  "value_coef": 0.5,
+  "value_scale": 10.0,
+  "gradient_clip": 0.5,
+  "epochs": 6,
+  "minibatch": 128,
+  "reward": "-.01 * realized aircraft-seconds - incremental separation/restricted/sector aircraft-seconds + 2 arrivals - 20 official timeouts; gamma-consistent feasible-distance potential shaping",
+  "potential": "Phi=-.01*sum(clipped remaining feasible distance)/maximum TAS; terminal Phi=0; all official 3000-s timeouts are terminal task outcomes, rollout cuts bootstrap",
+  "initial_policy_sha256": "01d67ce109e1f5e1b446826ce3d06110f4aaa80e3692ec71fc0dc4a862c983d2",
+  "source_hashes": {
+    "controller_r19.py": "b51536ec04f00d1c1751f90332691444eeef5edd74d513397d98197e7b407f9c",
+    "environment_r19.py": "96358a49f46502f60bea90daf4089693d5f5aea893f2af6b3a5ed8867c5d3a29",
+    "policy_r19.py": "c971ffc728e657c778d4a57830aa46c83114cd38c97195544724bdeeecdad8f8",
+    "train_r19.py": "1b4d7bc66fdc36d6fe7601c5e0707e23278462e35fb14067abe202d87578a569"
+  }
+}

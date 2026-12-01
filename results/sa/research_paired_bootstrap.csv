@@ -1,0 +1,11 @@
+comparison,metric,scenarios,difference,ci_low,ci_high
+Candidate-PPO minus Candidate-Deterministic,safe,100,0.0,0.0,0.0
+Candidate-PPO minus Candidate-Deterministic,arrived,100,0.0,0.0,0.0
+Candidate-PPO minus Candidate-Deterministic,flight_s,100,-3.29,-19.48075,15.440249999999995
+Candidate-PPO minus Candidate-Deterministic,RT,99,-0.0005807640778718,-0.0206142331354212,0.0235495643286983
+Candidate-PPO minus Candidate-Deterministic,RD,99,0.0103824234684869,-0.0061367874777228,0.0305446076414952
+Candidate-PPO minus Candidate-Deterministic,RV,99,-0.0100791230468933,-0.0151565003894199,-0.0043157966175349
+Candidate-PPO minus Candidate-Deterministic,separation_s,100,0.0,0.0,0.0
+Candidate-PPO minus Candidate-Deterministic,restricted_s,100,0.0,0.0,0.0
+Candidate-PPO minus Candidate-Deterministic,sector_s,100,0.0,0.0,0.0
+Candidate-PPO minus Candidate-Deterministic,new_separation_exposure_s,100,0.0,0.0,0.0

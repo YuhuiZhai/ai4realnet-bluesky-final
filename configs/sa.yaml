@@ -1,0 +1,23 @@
+{
+  "track": "sa",
+  "policy": {
+    "source": "historical-source/residual_004096.pt",
+    "model": "models/sa_policy.pt",
+    "sha256": "5443e398454cfec8aba1b732850ab188420420b92939b00a45051efb11e1b85a",
+    "trained_transitions": 4096,
+    "continuous_refinement": false
+  },
+  "canonical": {
+    "seed": 42,
+    "scenarios": 1000
+  },
+  "research": {
+    "seed": 92812001,
+    "scenarios": 100
+  },
+  "decision_seconds": 10,
+  "native_sample_seconds": 1,
+  "timeout_seconds": 3000,
+  "controlled_aircraft": 1,
+  "scripted_aircraft": 10
+}

@@ -1,0 +1,11 @@
+{
+  "original_source": "r19_residual_selection/train_r19.py",
+  "original_sha256": "1b4d7bc66fdc36d6fe7601c5e0707e23278462e35fb14067abe202d87578a569",
+  "adaptations": [
+    "Portable imports and output root",
+    "Fresh zero-residual initialization instead of requiring an initial checkpoint",
+    "Remove expired historical wall-clock cutoff; optional AIRSPACE_TRAIN_STOP",
+    "Defaults match selected checkpoint transitions and original workers/rollout",
+    "Original optimizer, PPO objective, sampling, GAE and worker logic retained"
+  ]
+}

@@ -1,0 +1,2 @@
+# Preserve the exact bytes of frozen sources, evidence and hash manifests on every OS.
+* -text

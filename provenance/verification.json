@@ -1,0 +1,110 @@
+{
+  "completed_utc": "2026-12-01T07:26:07.135915+00:00",
+  "model_hashes_verified": true,
+  "moved_copy_outside_original_project": true,
+  "isolated_installation": {
+    "passed": true,
+    "method": "Fresh virtual environment; uv installed 43 packages from repacked cached wheel payloads with original package metadata. No original site-packages or editable project imports.",
+    "registry_installation": "Attempted but blocked by DNS; PyPI/network installation is not claimed verified.",
+    "original_version_differences": {
+      "packaging": {
+        "original": "26.2",
+        "isolated": "26.3"
+      }
+    }
+  },
+  "external_research_imports": [],
+  "complete_official_native_scenarios": {
+    "sa": "Original and packaged complete canonical scene 0, 93 decisions; official harness smoke also completed.",
+    "ma": "Original and packaged complete canonical scene 0, 100 decisions; separate official harness smoke also completed."
+  },
+  "parity": {
+    "sa": "All predictions, saved-pool inference, 93/93 candidate pools/actions, native commands, one-second trajectories and nine official metrics exactly match.",
+    "ma": "Predictions and saved-pool inference exactly match. 99/100 candidate pools match; all 100 selected actions, native commands, one-second trajectories and official metrics match.",
+    "ma_difference": "At native t=90 s the packaged run reached the existing time guard with six candidates versus eight originally. Both selected slot zero. No controller guard was altered."
+  },
+  "scenario_generators": {
+    "sa_canonical": 1000,
+    "ma_canonical": 1000,
+    "sa_research": 100,
+    "ma_research": 100,
+    "all_fingerprints_and_canonical_rng_states_match": true
+  },
+  "report_reconstruction": "All archived native aggregate/cohort tables and reported numerical outcome claims reconstructed, including exact paired bootstrap interval.",
+  "videos": "All 12 newly rendered MP4s fully decoded at 1920x1080/20fps; combined frames equal concatenated individual clips; five distinct scenes per track. All label bounds checked, previews visually reviewed.",
+  "training": "No retraining. Original seeded initialization verified tensor-for-tensor for both tracks; CLI import/help and syntax checks completed. PPO optimization was not executed.",
+  "resume_and_collection": "Moved-copy official MA resume skipped the completed scene; collector reconciled native records and references.",
+  "publication": "Standalone local Git repository; no configured remote, no push, no competition submission.",
+  "limitations": [
+    "Full candidate search is wall-clock bounded; cross-machine execution can vary.",
+    "Fresh PyPI installation and Linux/macOS execution were not tested.",
+    "Training loops were not executed; optional retraining does not promise checkpoint-byte reproduction.",
+    "Report PDF retains its original MA80/1000 cutoff. Any later canonical follow-up is stored separately."
+  ],
+  "verification_steps": [
+    {
+      "name": "create_venv",
+      "returncode": 0,
+      "seconds": 0.12541009997949004
+    },
+    {
+      "name": "install_cached_wheels",
+      "returncode": 0,
+      "seconds": 67.13596270000562
+    },
+    {
+      "name": "package_report_tables",
+      "returncode": 0,
+      "seconds": 3.4182531999540515
+    },
+    {
+      "name": "sa_packaged",
+      "returncode": 0,
+      "seconds": 74.2560635000118
+    },
+    {
+      "name": "sa_original",
+      "returncode": 0,
+      "seconds": 66.55836189998081
+    },
+    {
+      "name": "sa_parity",
+      "returncode": 0,
+      "seconds": 2.841984600003343
+    },
+    {
+      "name": "ma_packaged",
+      "returncode": 0,
+      "seconds": 167.4676863999921
+    },
+    {
+      "name": "ma_original",
+      "returncode": 0,
+      "seconds": 140.09802430000855
+    },
+    {
+      "name": "ma_parity",
+      "returncode": 0,
+      "seconds": 1.8081312999711372
+    },
+    {
+      "name": "portable_official_ma_smoke",
+      "returncode": 0,
+      "seconds": 121.10896139999386
+    },
+    {
+      "name": "portable_resume",
+      "returncode": 0,
+      "seconds": 15.449289400014095
+    },
+    {
+      "name": "portable_collect",
+      "returncode": 0,
+      "seconds": 1.4201242999988608
+    }
+  ],
+  "test_setup_issues": [
+    "Registry DNS/index unavailable; installed cached wheels instead.",
+    "Windows long-path issue affected the original reference cache; relocated only its cache I/O within the temporary audit copy and reran successfully."
+  ]
+}

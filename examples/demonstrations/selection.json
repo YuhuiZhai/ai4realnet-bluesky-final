@@ -1,0 +1,1511 @@
+[
+  {
+    "track": "sa",
+    "episode": 12,
+    "stream_seed": 92812001,
+    "folder": "research-source/r28_sa_validation/evaluation/fresh/Candidate-PPO/episode_0012",
+    "model_sha256": "5443e398454cfec8aba1b732850ab188420420b92939b00a45051efb11e1b85a",
+    "scene_sha256": "64c7ecd837c441ae53f5b28b9602a0e7f0cdef90b965fd6e5b98bb3f8c8377a4",
+    "blocked_direct_routes": 1,
+    "speed_range_mps": 55.58467502143358,
+    "heading_range_deg": 147.63403808217814,
+    "close_pair_seconds": 1165,
+    "minimum_separation_m": 13343.140244495575,
+    "duration_s": 1177.0,
+    "events": [
+      {
+        "type": "crossing",
+        "pair": [
+          "KL001",
+          "AC3"
+        ],
+        "time": 509,
+        "predicted_cpa_m": 3425.326467877594,
+        "predicted_time_to_cpa_s": 229.78842566178824,
+        "heading_difference_deg": 45.708701015468876,
+        "speed_range_next150_mps": {
+          "KL001": 37.18173593288333,
+          "AC3": 0.0
+        },
+        "heading_range_next150_deg": {
+          "KL001": 59.13548322783135,
+          "AC3": 23.418198950963458
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL001",
+          "AC9"
+        ],
+        "time": 448,
+        "predicted_cpa_m": 231.89429128767568,
+        "predicted_time_to_cpa_s": 188.29489366445816,
+        "heading_difference_deg": 176.4096556491561,
+        "speed_range_next150_mps": {
+          "KL001": 31.305424761725348,
+          "AC9": 0.0
+        },
+        "heading_range_next150_deg": {
+          "KL001": 92.17601225250435,
+          "AC9": 0.10170593369751753
+        }
+      }
+    ]
+  },
+  {
+    "track": "sa",
+    "episode": 40,
+    "stream_seed": 92812001,
+    "folder": "research-source/r28_sa_validation/evaluation/fresh/Candidate-PPO/episode_0040",
+    "model_sha256": "5443e398454cfec8aba1b732850ab188420420b92939b00a45051efb11e1b85a",
+    "scene_sha256": "158703104a30dd19c7860ca37fd37730e2179d3ca7d06d2662488f292ce2829d",
+    "blocked_direct_routes": 1,
+    "speed_range_mps": 13.181097896676135,
+    "heading_range_deg": 102.1362163065981,
+    "close_pair_seconds": 722,
+    "minimum_separation_m": 13197.814061918603,
+    "duration_s": 1182.0,
+    "events": [
+      {
+        "type": "crossing",
+        "pair": [
+          "KL001",
+          "AC8"
+        ],
+        "time": 0,
+        "predicted_cpa_m": 4231.176258749547,
+        "predicted_time_to_cpa_s": 207.93658440661872,
+        "heading_difference_deg": 120.99385262883811,
+        "speed_range_next150_mps": {
+          "KL001": 13.181097896676135,
+          "AC8": 0.7817570327729584
+        },
+        "heading_range_next150_deg": {
+          "KL001": 37.94509519730391,
+          "AC8": 0.17521022449884677
+        }
+      }
+    ]
+  },
+  {
+    "track": "sa",
+    "episode": 60,
+    "stream_seed": 92812001,
+    "folder": "research-source/r28_sa_validation/evaluation/fresh/Candidate-PPO/episode_0060",
+    "model_sha256": "5443e398454cfec8aba1b732850ab188420420b92939b00a45051efb11e1b85a",
+    "scene_sha256": "4d490db6004ad092c03999301a7066099075111064db03bcc839749bca938973",
+    "blocked_direct_routes": 0,
+    "speed_range_mps": 46.05834978559514,
+    "heading_range_deg": 264.5344687657052,
+    "close_pair_seconds": 1607,
+    "minimum_separation_m": 11723.97164180617,
+    "duration_s": 1443.0,
+    "events": [
+      {
+        "type": "headon",
+        "pair": [
+          "KL001",
+          "AC1"
+        ],
+        "time": 617,
+        "predicted_cpa_m": 7214.853820236765,
+        "predicted_time_to_cpa_s": 99.37170151581515,
+        "heading_difference_deg": 151.4595040485899,
+        "speed_range_next150_mps": {
+          "KL001": 5.913760553590095,
+          "AC1": 0.0
+        },
+        "heading_range_next150_deg": {
+          "KL001": 75.85385918778914,
+          "AC1": 0.012795371318014843
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL001",
+          "AC1"
+        ],
+        "time": 526,
+        "predicted_cpa_m": 81.85056799613798,
+        "predicted_time_to_cpa_s": 208.1825185885685,
+        "heading_difference_deg": 112.35394286287146,
+        "speed_range_next150_mps": {
+          "KL001": 22.10777264992518,
+          "AC1": 0.0
+        },
+        "heading_range_next150_deg": {
+          "KL001": 65.72188117937262,
+          "AC1": 20.935161133411587
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL001",
+          "AC4"
+        ],
+        "time": 110,
+        "predicted_cpa_m": 8243.007826729152,
+        "predicted_time_to_cpa_s": 177.57790605846026,
+        "heading_difference_deg": 131.60615185576927,
+        "speed_range_next150_mps": {
+          "KL001": 13.185922635730009,
+          "AC4": 0.0
+        },
+        "heading_range_next150_deg": {
+          "KL001": 31.877890419620737,
+          "AC4": 0.23911161841499834
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL001",
+          "AC6"
+        ],
+        "time": 1138,
+        "predicted_cpa_m": 3789.655753952381,
+        "predicted_time_to_cpa_s": 183.66696485546646,
+        "heading_difference_deg": 45.41739806780063,
+        "speed_range_next150_mps": {
+          "KL001": 45.225220089871925,
+          "AC6": 0.0
+        },
+        "heading_range_next150_deg": {
+          "KL001": 132.4297303750337,
+          "AC6": 0.014828858978286466
+        }
+      }
+    ]
+  },
+  {
+    "track": "sa",
+    "episode": 93,
+    "stream_seed": 92812001,
+    "folder": "research-source/r28_sa_validation/evaluation/fresh/Candidate-PPO/episode_0093",
+    "model_sha256": "5443e398454cfec8aba1b732850ab188420420b92939b00a45051efb11e1b85a",
+    "scene_sha256": "fc39db7c9f06a3c01b9ebb34aa6922bd1ff9eb106299761bd5c62a12850f9e63",
+    "blocked_direct_routes": 0,
+    "speed_range_mps": 19.086679564919763,
+    "heading_range_deg": 113.10922515652268,
+    "close_pair_seconds": 243,
+    "minimum_separation_m": 13831.596580449854,
+    "duration_s": 775.0,
+    "events": [
+      {
+        "type": "headon",
+        "pair": [
+          "KL001",
+          "AC3"
+        ],
+        "time": 158,
+        "predicted_cpa_m": 1.9879384829245659,
+        "predicted_time_to_cpa_s": 147.69459412494808,
+        "heading_difference_deg": 162.9174781721329,
+        "speed_range_next150_mps": {
+          "KL001": 17.393289981330867,
+          "AC3": 0.0
+        },
+        "heading_range_next150_deg": {
+          "KL001": 54.36053677699756,
+          "AC3": 0.04708840340851196
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL001",
+          "AC5"
+        ],
+        "time": 100,
+        "predicted_cpa_m": 2888.151008226614,
+        "predicted_time_to_cpa_s": 193.6547382969256,
+        "heading_difference_deg": 163.38319446151803,
+        "speed_range_next150_mps": {
+          "KL001": 13.908623395326117,
+          "AC5": 0.0
+        },
+        "heading_range_next150_deg": {
+          "KL001": 85.66109908997453,
+          "AC5": 0.19101773149059514
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL001",
+          "AC6"
+        ],
+        "time": 40,
+        "predicted_cpa_m": 5318.446335180404,
+        "predicted_time_to_cpa_s": 221.07142693895324,
+        "heading_difference_deg": 168.83669648663124,
+        "speed_range_next150_mps": {
+          "KL001": 9.374467687740747,
+          "AC6": 0.0
+        },
+        "heading_range_next150_deg": {
+          "KL001": 70.66877128483947,
+          "AC6": 0.13692786604155763
+        }
+      }
+    ]
+  },
+  {
+    "track": "sa",
+    "episode": 96,
+    "stream_seed": 92812001,
+    "folder": "research-source/r28_sa_validation/evaluation/fresh/Candidate-PPO/episode_0096",
+    "model_sha256": "5443e398454cfec8aba1b732850ab188420420b92939b00a45051efb11e1b85a",
+    "scene_sha256": "d64068eef1f91ff18f3292a7f505e81806198786934a406868f2d7756fcf1a90",
+    "blocked_direct_routes": 0,
+    "speed_range_mps": 44.50436131444147,
+    "heading_range_deg": 125.85932779635459,
+    "close_pair_seconds": 466,
+    "minimum_separation_m": 13306.102354055714,
+    "duration_s": 729.0,
+    "events": [
+      {
+        "type": "crossing",
+        "pair": [
+          "KL001",
+          "AC3"
+        ],
+        "time": 724,
+        "predicted_cpa_m": 6183.889173918055,
+        "predicted_time_to_cpa_s": 239.27775054869934,
+        "heading_difference_deg": 117.28782348653039,
+        "speed_range_next150_mps": {
+          "KL001": 0.0,
+          "AC3": 0.0
+        },
+        "heading_range_next150_deg": {
+          "KL001": 0.0,
+          "AC3": 0.0030284930971816552
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL001",
+          "AC4"
+        ],
+        "time": 177,
+        "predicted_cpa_m": 19.442068039308975,
+        "predicted_time_to_cpa_s": 160.38207069225862,
+        "heading_difference_deg": 174.46673090294001,
+        "speed_range_next150_mps": {
+          "KL001": 27.863476870282625,
+          "AC4": 0.0
+        },
+        "heading_range_next150_deg": {
+          "KL001": 79.62595511039454,
+          "AC4": 0.2694196684542781
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL001",
+          "AC10"
+        ],
+        "time": 140,
+        "predicted_cpa_m": 6160.655207193856,
+        "predicted_time_to_cpa_s": 142.81572078441053,
+        "heading_difference_deg": 150.85352639880276,
+        "speed_range_next150_mps": {
+          "KL001": 31.37953094507526,
+          "AC10": 0.0
+        },
+        "heading_range_next150_deg": {
+          "KL001": 110.91478810763581,
+          "AC10": 9.324373940036187
+        }
+      }
+    ]
+  },
+  {
+    "track": "ma",
+    "episode": 8,
+    "stream_seed": 87126001,
+    "folder": "research-source/r26_extended_final/evaluation/fresh/ma/R19-C/seed_0000/episode_0008",
+    "model_sha256": "6b50244908b764ce53f113f0cf550d50686e9aa6dd5ac842e58d85d29a27a934",
+    "scene_sha256": "b3da28a28c1e955a7e2a70d8ee7458e09b7cc730cd2c60a3275bbe154054877a",
+    "blocked_direct_routes": 7,
+    "speed_range_mps": 45.23577300755366,
+    "heading_range_deg": 156.9632821577866,
+    "close_pair_seconds": 998,
+    "minimum_separation_m": 13522.718396822314,
+    "duration_s": 1077.0,
+    "events": [
+      {
+        "type": "crossing",
+        "pair": [
+          "KL001",
+          "KL0010"
+        ],
+        "time": 509,
+        "predicted_cpa_m": 55.04315529296784,
+        "predicted_time_to_cpa_s": 218.58358171321913,
+        "heading_difference_deg": 71.39032603899693,
+        "speed_range_next150_mps": {
+          "KL001": 36.985174345037024,
+          "KL0010": 16.729877268341937
+        },
+        "heading_range_next150_deg": {
+          "KL001": 41.514356792163674,
+          "KL0010": 22.649911232899015
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL002",
+          "KL003"
+        ],
+        "time": 270,
+        "predicted_cpa_m": 3934.1677834542597,
+        "predicted_time_to_cpa_s": 195.27904844821973,
+        "heading_difference_deg": 161.733772899237,
+        "speed_range_next150_mps": {
+          "KL002": 0.001573859309985437,
+          "KL003": 3.851141627819743e-11
+        },
+        "heading_range_next150_deg": {
+          "KL002": 16.177192778701567,
+          "KL003": 23.702344537159103
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL005",
+          "KL0010"
+        ],
+        "time": 679,
+        "predicted_cpa_m": 2336.654719167044,
+        "predicted_time_to_cpa_s": 195.6821090980453,
+        "heading_difference_deg": 53.62520493701098,
+        "speed_range_next150_mps": {
+          "KL005": 0.0,
+          "KL0010": 0.0
+        },
+        "heading_range_next150_deg": {
+          "KL005": 0.0,
+          "KL0010": 0.0
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL006",
+          "KL008"
+        ],
+        "time": 311,
+        "predicted_cpa_m": 55.41229604070113,
+        "predicted_time_to_cpa_s": 214.84855116713726,
+        "heading_difference_deg": 57.87043298457752,
+        "speed_range_next150_mps": {
+          "KL006": 43.020036609613086,
+          "KL008": 6.017283190984074
+        },
+        "heading_range_next150_deg": {
+          "KL006": 3.6948373869454083,
+          "KL008": 32.616393610158696
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL008",
+          "KL0010"
+        ],
+        "time": 270,
+        "predicted_cpa_m": 5574.7386385043,
+        "predicted_time_to_cpa_s": 169.78325788031492,
+        "heading_difference_deg": 160.99020440772145,
+        "speed_range_next150_mps": {
+          "KL008": 10.433261798751687,
+          "KL0010": 18.296944092109698
+        },
+        "heading_range_next150_deg": {
+          "KL008": 36.010067409843096,
+          "KL0010": 25.289266435608113
+        }
+      }
+    ]
+  },
+  {
+    "track": "ma",
+    "episode": 20,
+    "stream_seed": 87126001,
+    "folder": "research-source/r26_extended_final/evaluation/fresh/ma/R19-C/seed_0000/episode_0020",
+    "model_sha256": "6b50244908b764ce53f113f0cf550d50686e9aa6dd5ac842e58d85d29a27a934",
+    "scene_sha256": "35d092fcb2958350c5348333fb106680a04f7ed549675887b2680b059342fbe1",
+    "blocked_direct_routes": 8,
+    "speed_range_mps": 73.10544614119304,
+    "heading_range_deg": 624.684857165663,
+    "close_pair_seconds": 4564,
+    "minimum_separation_m": 10642.440382762805,
+    "duration_s": 2436.0,
+    "events": [
+      {
+        "type": "headon",
+        "pair": [
+          "KL001",
+          "KL002"
+        ],
+        "time": 510,
+        "predicted_cpa_m": 1512.4360450884071,
+        "predicted_time_to_cpa_s": 173.4139894386081,
+        "heading_difference_deg": 179.2424087704469,
+        "speed_range_next150_mps": {
+          "KL001": 13.879452420430454,
+          "KL002": 10.434472477073427
+        },
+        "heading_range_next150_deg": {
+          "KL001": 60.52868791840211,
+          "KL002": 41.37927189275586
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL001",
+          "KL004"
+        ],
+        "time": 0,
+        "predicted_cpa_m": 7603.606093594788,
+        "predicted_time_to_cpa_s": 181.634793892142,
+        "heading_difference_deg": 65.27226815168794,
+        "speed_range_next150_mps": {
+          "KL001": 13.181097896676135,
+          "KL004": 13.181097896676135
+        },
+        "heading_range_next150_deg": {
+          "KL001": 66.17712242648625,
+          "KL004": 10.35712981363758
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL001",
+          "KL005"
+        ],
+        "time": 41,
+        "predicted_cpa_m": 7580.871343210227,
+        "predicted_time_to_cpa_s": 154.43699515996062,
+        "heading_difference_deg": 152.33472738435353,
+        "speed_range_next150_mps": {
+          "KL001": 1.9241497284383513e-11,
+          "KL005": 10.892841584672993
+        },
+        "heading_range_next150_deg": {
+          "KL001": 17.897589428172292,
+          "KL005": 21.725810823297593
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL001",
+          "KL007"
+        ],
+        "time": 785,
+        "predicted_cpa_m": 223.19382263027703,
+        "predicted_time_to_cpa_s": 210.5213942800419,
+        "heading_difference_deg": 128.50239861044926,
+        "speed_range_next150_mps": {
+          "KL001": 21.031802143215174,
+          "KL007": 10.448737100273007
+        },
+        "heading_range_next150_deg": {
+          "KL001": 47.70811555742888,
+          "KL007": 176.50271916905191
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL001",
+          "KL009"
+        ],
+        "time": 510,
+        "predicted_cpa_m": 2064.5775403556418,
+        "predicted_time_to_cpa_s": 133.43290420026412,
+        "heading_difference_deg": 179.80317753618675,
+        "speed_range_next150_mps": {
+          "KL001": 13.879452420430454,
+          "KL009": 16.259702449771396
+        },
+        "heading_range_next150_deg": {
+          "KL001": 60.52868791840211,
+          "KL009": 37.46057500706768
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL001",
+          "KL009"
+        ],
+        "time": 570,
+        "predicted_cpa_m": 3462.668819900125,
+        "predicted_time_to_cpa_s": 102.05703620726183,
+        "heading_difference_deg": 122.78648323325399,
+        "speed_range_next150_mps": {
+          "KL001": 13.879452420430454,
+          "KL009": 16.259702449771396
+        },
+        "heading_range_next150_deg": {
+          "KL001": 62.2660903388263,
+          "KL009": 37.46057500706768
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL002",
+          "KL006"
+        ],
+        "time": 300,
+        "predicted_cpa_m": 2108.826538909986,
+        "predicted_time_to_cpa_s": 166.09976356485785,
+        "heading_difference_deg": 45.60759019479241,
+        "speed_range_next150_mps": {
+          "KL002": 34.84199722219199,
+          "KL006": 20.883282279068013
+        },
+        "heading_range_next150_deg": {
+          "KL002": 42.74601184218951,
+          "KL006": 136.75067254138094
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL002",
+          "KL008"
+        ],
+        "time": 206,
+        "predicted_cpa_m": 1039.1911724125716,
+        "predicted_time_to_cpa_s": 203.64135169054543,
+        "heading_difference_deg": 150.0850110528456,
+        "speed_range_next150_mps": {
+          "KL002": 38.28165129521139,
+          "KL008": 24.785950116587912
+        },
+        "heading_range_next150_deg": {
+          "KL002": 57.273921826297396,
+          "KL008": 202.15228724114655
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL002",
+          "KL009"
+        ],
+        "time": 259,
+        "predicted_cpa_m": 7544.740458502686,
+        "predicted_time_to_cpa_s": 100.19969300787709,
+        "heading_difference_deg": 45.19044160263206,
+        "speed_range_next150_mps": {
+          "KL002": 27.887145231346494,
+          "KL009": 30.7395201529051
+        },
+        "heading_range_next150_deg": {
+          "KL002": 42.6097985919641,
+          "KL009": 99.6642505669027
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL002",
+          "KL0010"
+        ],
+        "time": 178,
+        "predicted_cpa_m": 53.71351112914009,
+        "predicted_time_to_cpa_s": 197.19236913770192,
+        "heading_difference_deg": 176.5055499723507,
+        "speed_range_next150_mps": {
+          "KL002": 41.75950474122149,
+          "KL0010": 34.79120235065096
+        },
+        "heading_range_next150_deg": {
+          "KL002": 42.48734112880156,
+          "KL0010": 133.053460751691
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL003",
+          "KL007"
+        ],
+        "time": 0,
+        "predicted_cpa_m": 5382.898457009566,
+        "predicted_time_to_cpa_s": 77.73245374300194,
+        "heading_difference_deg": 102.62160624208593,
+        "speed_range_next150_mps": {
+          "KL003": 13.870121854267666,
+          "KL007": 20.714248374244534
+        },
+        "heading_range_next150_deg": {
+          "KL003": 36.752980969591164,
+          "KL007": 95.1917135939309
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL006",
+          "KL008"
+        ],
+        "time": 245,
+        "predicted_cpa_m": 2.3900837377965924,
+        "predicted_time_to_cpa_s": 179.05341494033618,
+        "heading_difference_deg": 173.351838795768,
+        "speed_range_next150_mps": {
+          "KL006": 31.263048087542927,
+          "KL008": 21.30726199893701
+        },
+        "heading_range_next150_deg": {
+          "KL006": 124.40472020908399,
+          "KL008": 233.32936675351743
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL006",
+          "KL008"
+        ],
+        "time": 272,
+        "predicted_cpa_m": 769.5132588612071,
+        "predicted_time_to_cpa_s": 212.86081449050351,
+        "heading_difference_deg": 99.06538781250664,
+        "speed_range_next150_mps": {
+          "KL006": 25.881768366342,
+          "KL008": 20.880398158883366
+        },
+        "heading_range_next150_deg": {
+          "KL006": 120.99611790282786,
+          "KL008": 244.36426274053065
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL006",
+          "KL0010"
+        ],
+        "time": 213,
+        "predicted_cpa_m": 307.4033387598244,
+        "predicted_time_to_cpa_s": 171.9993895120167,
+        "heading_difference_deg": 176.34945149756152,
+        "speed_range_next150_mps": {
+          "KL006": 34.74039496464911,
+          "KL0010": 34.79503347268053
+        },
+        "heading_range_next150_deg": {
+          "KL006": 124.40472020908399,
+          "KL0010": 182.5738281546553
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL006",
+          "KL0010"
+        ],
+        "time": 270,
+        "predicted_cpa_m": 885.3293071017899,
+        "predicted_time_to_cpa_s": 140.47616120466964,
+        "heading_difference_deg": 126.21028567883555,
+        "speed_range_next150_mps": {
+          "KL006": 27.84077864182437,
+          "KL0010": 24.36056099563706
+        },
+        "heading_range_next150_deg": {
+          "KL006": 124.40472020908399,
+          "KL0010": 175.17198915563677
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL007",
+          "KL008"
+        ],
+        "time": 462,
+        "predicted_cpa_m": 3852.175180614879,
+        "predicted_time_to_cpa_s": 178.12652653752923,
+        "heading_difference_deg": 151.39017943922406,
+        "speed_range_next150_mps": {
+          "KL007": 13.398753756561632,
+          "KL008": 15.077356092031323
+        },
+        "heading_range_next150_deg": {
+          "KL007": 156.48742870629172,
+          "KL008": 7.554013692260809
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL007",
+          "KL008"
+        ],
+        "time": 516,
+        "predicted_cpa_m": 3332.2542980304393,
+        "predicted_time_to_cpa_s": 135.1649245213684,
+        "heading_difference_deg": 133.91978298183588,
+        "speed_range_next150_mps": {
+          "KL007": 13.51114775657976,
+          "KL008": 20.14115520010955
+        },
+        "heading_range_next150_deg": {
+          "KL007": 177.88669837352484,
+          "KL008": 44.487418498324544
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL008",
+          "KL009"
+        ],
+        "time": 194,
+        "predicted_cpa_m": 43.62632933366319,
+        "predicted_time_to_cpa_s": 172.65983419536565,
+        "heading_difference_deg": 175.12764575746678,
+        "speed_range_next150_mps": {
+          "KL008": 24.785950116587912,
+          "KL009": 31.313855452027298
+        },
+        "heading_range_next150_deg": {
+          "KL008": 188.78000675264073,
+          "KL009": 105.08768972786717
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL009",
+          "KL0010"
+        ],
+        "time": 131,
+        "predicted_cpa_m": 3816.7120084212747,
+        "predicted_time_to_cpa_s": 199.37833684963334,
+        "heading_difference_deg": 151.37978860564647,
+        "speed_range_next150_mps": {
+          "KL009": 32.48737347765231,
+          "KL0010": 18.436163232662835
+        },
+        "heading_range_next150_deg": {
+          "KL009": 28.259401470422734,
+          "KL0010": 43.873401460425605
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL009",
+          "KL0010"
+        ],
+        "time": 178,
+        "predicted_cpa_m": 8332.022144437984,
+        "predicted_time_to_cpa_s": 159.96734249393654,
+        "heading_difference_deg": 134.6247093865113,
+        "speed_range_next150_mps": {
+          "KL009": 34.79120232913141,
+          "KL0010": 34.79120235065096
+        },
+        "heading_range_next150_deg": {
+          "KL009": 99.01217245409389,
+          "KL0010": 133.053460751691
+        }
+      }
+    ]
+  },
+  {
+    "track": "ma",
+    "episode": 36,
+    "stream_seed": 87126001,
+    "folder": "research-source/r26_extended_final/evaluation/fresh/ma/R19-C/seed_0000/episode_0036",
+    "model_sha256": "6b50244908b764ce53f113f0cf550d50686e9aa6dd5ac842e58d85d29a27a934",
+    "scene_sha256": "6483f1abdae327d0f35318f86003d395b7275d236f56a82eeec75403c646c44c",
+    "blocked_direct_routes": 6,
+    "speed_range_mps": 55.58467505051355,
+    "heading_range_deg": 250.53684601253255,
+    "close_pair_seconds": 3373,
+    "minimum_separation_m": 13426.387949598942,
+    "duration_s": 1469.0,
+    "events": [
+      {
+        "type": "headon",
+        "pair": [
+          "KL001",
+          "KL0010"
+        ],
+        "time": 191,
+        "predicted_cpa_m": 5.741068493411757,
+        "predicted_time_to_cpa_s": 175.2525236808796,
+        "heading_difference_deg": 173.2989195407398,
+        "speed_range_next150_mps": {
+          "KL001": 19.79159402678063,
+          "KL0010": 35.13972781818836
+        },
+        "heading_range_next150_deg": {
+          "KL001": 40.534253319827364,
+          "KL0010": 133.7265248168805
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL001",
+          "KL0010"
+        ],
+        "time": 253,
+        "predicted_cpa_m": 7662.565153057192,
+        "predicted_time_to_cpa_s": 147.35099776597886,
+        "heading_difference_deg": 128.85606139336468,
+        "speed_range_next150_mps": {
+          "KL001": 37.6224761522346,
+          "KL0010": 34.696143110950445
+        },
+        "heading_range_next150_deg": {
+          "KL001": 27.34582265458894,
+          "KL0010": 171.15828463274465
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL002",
+          "KL005"
+        ],
+        "time": 4,
+        "predicted_cpa_m": 5105.12447661366,
+        "predicted_time_to_cpa_s": 212.7766998277563,
+        "heading_difference_deg": 174.92328453077886,
+        "speed_range_next150_mps": {
+          "KL002": 20.750474450270247,
+          "KL005": 9.703600475684198
+        },
+        "heading_range_next150_deg": {
+          "KL002": 58.40731354443556,
+          "KL005": 16.335024638855216
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL002",
+          "KL009"
+        ],
+        "time": 0,
+        "predicted_cpa_m": 3127.564424428786,
+        "predicted_time_to_cpa_s": 128.17825927762834,
+        "heading_difference_deg": 132.60533018596894,
+        "speed_range_next150_mps": {
+          "KL002": 20.750474450270247,
+          "KL009": 13.910227324620621
+        },
+        "heading_range_next150_deg": {
+          "KL002": 65.39361546821871,
+          "KL009": 72.95669851401992
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL004",
+          "KL006"
+        ],
+        "time": 630,
+        "predicted_cpa_m": 8718.370489795503,
+        "predicted_time_to_cpa_s": 136.0420105714202,
+        "heading_difference_deg": 105.88997307276644,
+        "speed_range_next150_mps": {
+          "KL004": 3.476308674286315,
+          "KL006": 3.4757214142994144
+        },
+        "heading_range_next150_deg": {
+          "KL004": 0.0,
+          "KL006": 0.0
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL004",
+          "KL007"
+        ],
+        "time": 590,
+        "predicted_cpa_m": 2136.4202771934656,
+        "predicted_time_to_cpa_s": 194.11647692426118,
+        "heading_difference_deg": 85.6787078439426,
+        "speed_range_next150_mps": {
+          "KL004": 3.477346877104111,
+          "KL007": 5.2381210480234586e-11
+        },
+        "heading_range_next150_deg": {
+          "KL004": 0.0,
+          "KL007": 16.23752471173169
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL006",
+          "KL009"
+        ],
+        "time": 723,
+        "predicted_cpa_m": 33.79966471811562,
+        "predicted_time_to_cpa_s": 239.92298002408725,
+        "heading_difference_deg": 86.48816917390235,
+        "speed_range_next150_mps": {
+          "KL006": 7.532191487030218,
+          "KL009": 3.9157184035859416
+        },
+        "heading_range_next150_deg": {
+          "KL006": 40.36069721821314,
+          "KL009": 36.02559579700452
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL006",
+          "KL0010"
+        ],
+        "time": 89,
+        "predicted_cpa_m": 5724.633317021195,
+        "predicted_time_to_cpa_s": 199.3126634510776,
+        "heading_difference_deg": 170.53457202251906,
+        "speed_range_next150_mps": {
+          "KL006": 6.229520959303528,
+          "KL0010": 27.829917954406937
+        },
+        "heading_range_next150_deg": {
+          "KL006": 38.65731367040665,
+          "KL0010": 17.067276946536914
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL007",
+          "KL009"
+        ],
+        "time": 703,
+        "predicted_cpa_m": 413.64379937184026,
+        "predicted_time_to_cpa_s": 141.08581063060976,
+        "heading_difference_deg": 118.75650436149226,
+        "speed_range_next150_mps": {
+          "KL007": 3.157651917717885e-11,
+          "KL009": 3.9157184035859416
+        },
+        "heading_range_next150_deg": {
+          "KL007": 27.535778653701858,
+          "KL009": 47.95508505952955
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL007",
+          "KL0010"
+        ],
+        "time": 172,
+        "predicted_cpa_m": 1839.9546625544763,
+        "predicted_time_to_cpa_s": 180.37004828660358,
+        "heading_difference_deg": 150.95373559582663,
+        "speed_range_next150_mps": {
+          "KL007": 0.0010382028590072423,
+          "KL0010": 35.48549816858463
+        },
+        "heading_range_next150_deg": {
+          "KL007": 57.66808075322241,
+          "KL0010": 133.7265248168805
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL008",
+          "KL0010"
+        ],
+        "time": 246,
+        "predicted_cpa_m": 849.0525076672902,
+        "predicted_time_to_cpa_s": 187.53967845273274,
+        "heading_difference_deg": 153.65313089570515,
+        "speed_range_next150_mps": {
+          "KL008": 20.102508429885177,
+          "KL0010": 31.331935320312482
+        },
+        "heading_range_next150_deg": {
+          "KL008": 37.71372415133612,
+          "KL0010": 176.77174692462324
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL008",
+          "KL0010"
+        ],
+        "time": 500,
+        "predicted_cpa_m": 7132.022182900928,
+        "predicted_time_to_cpa_s": 110.98517856415927,
+        "heading_difference_deg": 91.61310579674532,
+        "speed_range_next150_mps": {
+          "KL008": 14.345972086238362,
+          "KL0010": 31.32588982354845
+        },
+        "heading_range_next150_deg": {
+          "KL008": 67.56613293323365,
+          "KL0010": 71.37811433281041
+        }
+      }
+    ]
+  },
+  {
+    "track": "ma",
+    "episode": 37,
+    "stream_seed": 87126001,
+    "folder": "research-source/r26_extended_final/evaluation/fresh/ma/R19-C/seed_0000/episode_0037",
+    "model_sha256": "6b50244908b764ce53f113f0cf550d50686e9aa6dd5ac842e58d85d29a27a934",
+    "scene_sha256": "9476ed2b48dbdaf914183abd629640d6b558d938f0a9dea61317e9f6aa8dd2bf",
+    "blocked_direct_routes": 5,
+    "speed_range_mps": 38.27238037118863,
+    "heading_range_deg": 349.1527523726757,
+    "close_pair_seconds": 1386,
+    "minimum_separation_m": 12505.221370649588,
+    "duration_s": 1145.0,
+    "events": [
+      {
+        "type": "crossing",
+        "pair": [
+          "KL001",
+          "KL005"
+        ],
+        "time": 370,
+        "predicted_cpa_m": 535.922582934024,
+        "predicted_time_to_cpa_s": 211.26690747152674,
+        "heading_difference_deg": 109.80914731068822,
+        "speed_range_next150_mps": {
+          "KL001": 6.750398483662508,
+          "KL005": 26.248351206068662
+        },
+        "heading_range_next150_deg": {
+          "KL001": 38.603142597016166,
+          "KL005": 75.15543056505726
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL002",
+          "KL003"
+        ],
+        "time": 196,
+        "predicted_cpa_m": 103.28523610026967,
+        "predicted_time_to_cpa_s": 201.7171363052024,
+        "heading_difference_deg": 153.20025665350562,
+        "speed_range_next150_mps": {
+          "KL002": 16.749286488142076,
+          "KL003": 10.984122132784677
+        },
+        "heading_range_next150_deg": {
+          "KL002": 78.89572239759997,
+          "KL003": 53.073843827917834
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL002",
+          "KL003"
+        ],
+        "time": 318,
+        "predicted_cpa_m": 146.9439640241554,
+        "predicted_time_to_cpa_s": 120.58317162720566,
+        "heading_difference_deg": 112.01965793741442,
+        "speed_range_next150_mps": {
+          "KL002": 14.483334070006123,
+          "KL003": 10.173480431426015
+        },
+        "heading_range_next150_deg": {
+          "KL002": 139.82157090241915,
+          "KL003": 69.33370731747051
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL002",
+          "KL005"
+        ],
+        "time": 259,
+        "predicted_cpa_m": 2102.8561508864896,
+        "predicted_time_to_cpa_s": 185.70696077689456,
+        "heading_difference_deg": 150.42126785297341,
+        "speed_range_next150_mps": {
+          "KL002": 10.499217173112243,
+          "KL005": 17.379428390723376
+        },
+        "heading_range_next150_deg": {
+          "KL002": 117.98367463242673,
+          "KL005": 67.31117097251285
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL002",
+          "KL005"
+        ],
+        "time": 328,
+        "predicted_cpa_m": 417.2620329234323,
+        "predicted_time_to_cpa_s": 141.278388270086,
+        "heading_difference_deg": 120.16525742331834,
+        "speed_range_next150_mps": {
+          "KL002": 14.487850031433197,
+          "KL005": 33.19211636093732
+        },
+        "heading_range_next150_deg": {
+          "KL002": 141.36231047041224,
+          "KL005": 75.15543056505726
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL002",
+          "KL006"
+        ],
+        "time": 340,
+        "predicted_cpa_m": 6104.178770759921,
+        "predicted_time_to_cpa_s": 154.19022228796462,
+        "heading_difference_deg": 153.18681831715202,
+        "speed_range_next150_mps": {
+          "KL002": 14.487850031433197,
+          "KL006": 6.9502133869965235
+        },
+        "heading_range_next150_deg": {
+          "KL002": 142.91704655881398,
+          "KL006": 32.62809713629184
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL002",
+          "KL006"
+        ],
+        "time": 423,
+        "predicted_cpa_m": 11.198681238737198,
+        "predicted_time_to_cpa_s": 95.79031025148625,
+        "heading_difference_deg": 123.16168661357443,
+        "speed_range_next150_mps": {
+          "KL002": 23.612865070625503,
+          "KL006": 13.820197986264986
+        },
+        "heading_range_next150_deg": {
+          "KL002": 260.7437528443786,
+          "KL006": 41.777610450830814
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL003",
+          "KL005"
+        ],
+        "time": 700,
+        "predicted_cpa_m": 7357.221958405675,
+        "predicted_time_to_cpa_s": 198.55451331334427,
+        "heading_difference_deg": 70.57821729622935,
+        "speed_range_next150_mps": {
+          "KL003": 27.839118551009904,
+          "KL005": 5.367937405550379
+        },
+        "heading_range_next150_deg": {
+          "KL003": 4.806870715110567,
+          "KL005": 1.1188569694289683
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL003",
+          "KL006"
+        ],
+        "time": 700,
+        "predicted_cpa_m": 104.8948761041155,
+        "predicted_time_to_cpa_s": 71.63166667523731,
+        "heading_difference_deg": 115.54690492199421,
+        "speed_range_next150_mps": {
+          "KL003": 6.9575078273365705,
+          "KL006": 0.0
+        },
+        "heading_range_next150_deg": {
+          "KL003": 4.806870715110567,
+          "KL006": 0.0
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL005",
+          "KL006"
+        ],
+        "time": 333,
+        "predicted_cpa_m": 3834.344091479413,
+        "predicted_time_to_cpa_s": 233.20293435223962,
+        "heading_difference_deg": 55.26985554517398,
+        "speed_range_next150_mps": {
+          "KL005": 33.19211636093826,
+          "KL006": 6.9502133869965235
+        },
+        "heading_range_next150_deg": {
+          "KL005": 75.15543056505726,
+          "KL006": 32.62809713629184
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL007",
+          "KL008"
+        ],
+        "time": 371,
+        "predicted_cpa_m": 203.45937149763077,
+        "predicted_time_to_cpa_s": 158.67728101040493,
+        "heading_difference_deg": 166.00000201219706,
+        "speed_range_next150_mps": {
+          "KL007": 6.955102522792231,
+          "KL008": 22.07339593169877
+        },
+        "heading_range_next150_deg": {
+          "KL007": 57.9925381701558,
+          "KL008": 98.91774861909776
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL007",
+          "KL008"
+        ],
+        "time": 390,
+        "predicted_cpa_m": 331.9449795826606,
+        "predicted_time_to_cpa_s": 150.3352664387868,
+        "heading_difference_deg": 133.2165516550993,
+        "speed_range_next150_mps": {
+          "KL007": 6.955102522792231,
+          "KL008": 21.851775388442434
+        },
+        "heading_range_next150_deg": {
+          "KL007": 42.16899591423593,
+          "KL008": 116.25757304192743
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL008",
+          "KL0010"
+        ],
+        "time": 405,
+        "predicted_cpa_m": 206.42839881645187,
+        "predicted_time_to_cpa_s": 196.46047388896227,
+        "heading_difference_deg": 160.97555670473287,
+        "speed_range_next150_mps": {
+          "KL008": 23.514504705791694,
+          "KL0010": 11.602363447121235
+        },
+        "heading_range_next150_deg": {
+          "KL008": 116.25757304192743,
+          "KL0010": 78.72039678651703
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL008",
+          "KL0010"
+        ],
+        "time": 535,
+        "predicted_cpa_m": 49.13203277789197,
+        "predicted_time_to_cpa_s": 202.6717274265231,
+        "heading_difference_deg": 64.16310893862405,
+        "speed_range_next150_mps": {
+          "KL008": 35.58467502143634,
+          "KL0010": 11.60236344713087
+        },
+        "heading_range_next150_deg": {
+          "KL008": 105.69302869612756,
+          "KL0010": 108.29401013123957
+        }
+      }
+    ]
+  },
+  {
+    "track": "ma",
+    "episode": 40,
+    "stream_seed": 87126001,
+    "folder": "research-source/r26_extended_final/evaluation/fresh/ma/R19-C/seed_0000/episode_0040",
+    "model_sha256": "6b50244908b764ce53f113f0cf550d50686e9aa6dd5ac842e58d85d29a27a934",
+    "scene_sha256": "aa63548943e0c6ff95dfb40114eb09222f4c5938490e3d048aa878cd1af8afbc",
+    "blocked_direct_routes": 10,
+    "speed_range_mps": 55.58467503085711,
+    "heading_range_deg": 421.5241881240149,
+    "close_pair_seconds": 1530,
+    "minimum_separation_m": 12040.583239394804,
+    "duration_s": 1165.0,
+    "events": [
+      {
+        "type": "headon",
+        "pair": [
+          "KL001",
+          "KL005"
+        ],
+        "time": 41,
+        "predicted_cpa_m": 33.41345766511592,
+        "predicted_time_to_cpa_s": 182.2226436802245,
+        "heading_difference_deg": 179.55728608403263,
+        "speed_range_next150_mps": {
+          "KL001": 16.730195349979255,
+          "KL005": 7.568788566797338
+        },
+        "heading_range_next150_deg": {
+          "KL001": 68.93388567573017,
+          "KL005": 116.65673826044315
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL001",
+          "KL005"
+        ],
+        "time": 160,
+        "predicted_cpa_m": 220.13276677754513,
+        "predicted_time_to_cpa_s": 98.01752414365843,
+        "heading_difference_deg": 99.69479322936547,
+        "speed_range_next150_mps": {
+          "KL001": 24.337666193407813,
+          "KL005": 22.061180654511674
+        },
+        "heading_range_next150_deg": {
+          "KL001": 73.21175953976228,
+          "KL005": 76.05168185761215
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL001",
+          "KL006"
+        ],
+        "time": 671,
+        "predicted_cpa_m": 100.19930175465903,
+        "predicted_time_to_cpa_s": 180.44152212894812,
+        "heading_difference_deg": 129.29391072010787,
+        "speed_range_next150_mps": {
+          "KL001": 3.851141627819743e-11,
+          "KL006": 1.9241497284383513e-11
+        },
+        "heading_range_next150_deg": {
+          "KL001": 35.1039689294585,
+          "KL006": 16.731867777557813
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL001",
+          "KL007"
+        ],
+        "time": 185,
+        "predicted_cpa_m": 469.1927071213509,
+        "predicted_time_to_cpa_s": 146.4958750949341,
+        "heading_difference_deg": 158.91947711213197,
+        "speed_range_next150_mps": {
+          "KL001": 31.29116090766206,
+          "KL007": 17.396584099387866
+        },
+        "heading_range_next150_deg": {
+          "KL001": 74.11453962213662,
+          "KL007": 49.69144782817971
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL001",
+          "KL007"
+        ],
+        "time": 253,
+        "predicted_cpa_m": 3356.806265696744,
+        "predicted_time_to_cpa_s": 101.79964410955102,
+        "heading_difference_deg": 126.01833641854319,
+        "speed_range_next150_mps": {
+          "KL001": 26.168776610928575,
+          "KL007": 15.484065646967878
+        },
+        "heading_range_next150_deg": {
+          "KL001": 74.11453962213662,
+          "KL007": 103.66209834328244
+        }
+      },
+      {
+        "type": "headon",
+        "pair": [
+          "KL002",
+          "KL009"
+        ],
+        "time": 266,
+        "predicted_cpa_m": 19.178565640063205,
+        "predicted_time_to_cpa_s": 162.12685972257412,
+        "heading_difference_deg": 164.19813265053972,
+        "speed_range_next150_mps": {
+          "KL002": 20.87010684077697,
+          "KL009": 33.110702099695175
+        },
+        "heading_range_next150_deg": {
+          "KL002": 16.54334610587171,
+          "KL009": 196.90887734324326
+        }
+      },
+      {
+        "type": "crossing",
+        "pair": [
+          "KL002",
+          "KL009"
+        ],
+        "time": 314,
+        "predicted_cpa_m": 5092.045941389653,
+        "predicted_time_to_cpa_s": 129.4034695776211,
+        "heading_difference_deg": 134.0748903061837,
+        "speed_range_next150_mps": {
+          "KL002": 20.87010684077697,
+          "KL009": 20.88001016832473
+        },
+        "heading_range_next150_deg": {
+          "KL002": 16.53497562042391,
+          "KL009": 216.6105586864426
+        }
+      }
+    ]
+  }
+]

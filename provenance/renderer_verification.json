@@ -1,0 +1,136 @@
+{
+  "passed": true,
+  "videos": [
+    {
+      "file": "SA_01_scenario_0040.mp4",
+      "frames": 360,
+      "seconds": 18.0,
+      "fps": 20,
+      "width": 1920,
+      "height": 1080,
+      "full_decode_passed": true,
+      "sha256": "7732ba0a6d227ec6c6489700e7c1a4baf3692e1434aa00e6043b9a5da41e4413"
+    },
+    {
+      "file": "SA_02_scenario_0093.mp4",
+      "frames": 360,
+      "seconds": 18.0,
+      "fps": 20,
+      "width": 1920,
+      "height": 1080,
+      "full_decode_passed": true,
+      "sha256": "fcc6b312885ded607ed8793101d4d726d49eb69dbbd20237d1539a02303af05f"
+    },
+    {
+      "file": "SA_03_scenario_0012.mp4",
+      "frames": 360,
+      "seconds": 18.0,
+      "fps": 20,
+      "width": 1920,
+      "height": 1080,
+      "full_decode_passed": true,
+      "sha256": "601fac3c6097d4d53186d6d4d9bc7f06b1ca73b8d33f3ed172bb5f70d0dfc994"
+    },
+    {
+      "file": "SA_04_scenario_0096.mp4",
+      "frames": 360,
+      "seconds": 18.0,
+      "fps": 20,
+      "width": 1920,
+      "height": 1080,
+      "full_decode_passed": true,
+      "sha256": "7031e44dc29bf6401a67881e207db9b37fd40ad52d78de8b8cdb81b8430941f0"
+    },
+    {
+      "file": "SA_05_scenario_0060.mp4",
+      "frames": 360,
+      "seconds": 18.0,
+      "fps": 20,
+      "width": 1920,
+      "height": 1080,
+      "full_decode_passed": true,
+      "sha256": "529316d644353c0c9c8cfcc6a1bffc386f07fc6f67a211cef87df1f9ff97fd56"
+    },
+    {
+      "file": "SA_demonstration.mp4",
+      "frames": 1800,
+      "seconds": 90.0,
+      "fps": 20,
+      "width": 1920,
+      "height": 1080,
+      "full_decode_passed": true,
+      "sha256": "c7a9d5c5d77c988366b64d57f50e5212e92ff62d562ce91ba6f38a96c95a43b4"
+    },
+    {
+      "file": "MA_01_scenario_0036.mp4",
+      "frames": 360,
+      "seconds": 18.0,
+      "fps": 20,
+      "width": 1920,
+      "height": 1080,
+      "full_decode_passed": true,
+      "sha256": "6cfa60f0adaa9bbb4d7dce574c9ed13fad3757250769969a68093bafa2eef030"
+    },
+    {
+      "file": "MA_02_scenario_0040.mp4",
+      "frames": 360,
+      "seconds": 18.0,
+      "fps": 20,
+      "width": 1920,
+      "height": 1080,
+      "full_decode_passed": true,
+      "sha256": "10ccd5759f0dc551121ff34d5888a5afc788ef7d7143b31afbfa6265004c11bf"
+    },
+    {
+      "file": "MA_03_scenario_0037.mp4",
+      "frames": 360,
+      "seconds": 18.0,
+      "fps": 20,
+      "width": 1920,
+      "height": 1080,
+      "full_decode_passed": true,
+      "sha256": "485d1fe985a804d114ccd9ffbd7a7bb5c5a48d5d2ab6ff815778366261bd93b2"
+    },
+    {
+      "file": "MA_04_scenario_0008.mp4",
+      "frames": 360,
+      "seconds": 18.0,
+      "fps": 20,
+      "width": 1920,
+      "height": 1080,
+      "full_decode_passed": true,
+      "sha256": "1b9d2bfb8ffae6d95edbc6f86661f51d2b181794807fea439a6b40a5754ae530"
+    },
+    {
+      "file": "MA_05_scenario_0020.mp4",
+      "frames": 360,
+      "seconds": 18.0,
+      "fps": 20,
+      "width": 1920,
+      "height": 1080,
+      "full_decode_passed": true,
+      "sha256": "f8a4202ceaa1602343e0e82f3a9898923b2b55bdae78ee4125c437a9252ae53e"
+    },
+    {
+      "file": "MA_demonstration.mp4",
+      "frames": 1800,
+      "seconds": 90.0,
+      "fps": 20,
+      "width": 1920,
+      "height": 1080,
+      "full_decode_passed": true,
+      "sha256": "49615012aca6437c2676b794b35c356e670a8a38ac1eb2a3f6bf8b0e25c2d5ab"
+    }
+  ],
+  "combined": {
+    "sa": {
+      "distinct_scenarios": 5,
+      "combined_matches_individual_frames": true
+    },
+    "ma": {
+      "distinct_scenarios": 5,
+      "combined_matches_individual_frames": true
+    }
+  },
+  "labels": "Renderer asserted every drawn label within frame bounds; preview frames visually reviewed."
+}

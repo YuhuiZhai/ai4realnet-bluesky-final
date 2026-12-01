@@ -1,0 +1,25 @@
+{
+  "python": "3.12.3 | packaged by conda-forge | (main, Apr 15 2024, 18:20:11) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "threads_per_worker": 1,
+  "packages": {
+    "torch": "2.12.0",
+    "numpy": "2.2.6",
+    "pandas": "3.0.3",
+    "scipy": "1.17.1",
+    "shapely": "2.1.2",
+    "gymnasium": "1.2.3",
+    "stable-baselines3": "2.8.0",
+    "pettingzoo": "1.26.1",
+    "supersuit": "3.11.0",
+    "bluesky-simulator": "1.1.1",
+    "pygame": "2.6.1",
+    "matplotlib": "3.10.9",
+    "Pillow": "12.2.0",
+    "pyqt6": "6.11.0",
+    "setuptools": "81.0.0"
+  },
+  "historical_validation_scope": "Existing installed environment; no clean-environment dependency installation was performed.",
+  "scope": "Original evaluation environment. The separate consolidation installation is recorded in provenance/isolated_environment.json and provenance/verification.json."
+}

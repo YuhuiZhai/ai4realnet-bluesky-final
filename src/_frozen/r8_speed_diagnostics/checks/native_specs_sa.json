@@ -1,0 +1,53 @@
+{
+  "kind": "sa",
+  "aircraft_type": "A320",
+  "altitude_m": 350.0,
+  "initial_cas_mps": 150.0,
+  "initial_tas_mps": 152.40357712476657,
+  "minimum_cas_mps": 67.0,
+  "maximum_cas_mps": 163.0,
+  "minimum_tas_mps": 68.12606688714597,
+  "maximum_tas_mps": 165.5846750214427,
+  "speed_delta_knots": 6.666666666666667,
+  "speed_delta_cas_mps": 3.4296375559030925,
+  "decision_seconds": 10,
+  "simulation_step_seconds": 1,
+  "performance_update_seconds": 1.0,
+  "performance_parameters": {
+    "Sref": 124.0,
+    "mass": 60300.0,
+    "engbpr": 5.9,
+    "engnum": 2.0,
+    "engthrmax": 117900.0,
+    "cd0_clean": 0.018,
+    "k_clean": 0.039,
+    "mmo": 0.8,
+    "vmin": 67.0,
+    "vmax": 163.0,
+    "axmax": 2.37
+  },
+  "acceleration_bound_formula": "max(0.5,(maximum_thrust(speed,altitude,phase)-drag(speed,phase))/mass); symmetric magnitude for deceleration",
+  "level_envelope_accel_min_mps2": 0.8644661943360368,
+  "level_envelope_accel_max_mps2": 1.4729631457515633,
+  "level_envelope_max_at_tas_mps": 82.36115824647226,
+  "native_replay_max_errors": {
+    "lat": 7.105427357601002e-15,
+    "lon": 8.881784197001252e-16,
+    "tas": 2.842170943040401e-14,
+    "cas_reconstruction": 3.979039320256561e-13,
+    "gs_reconstruction": 2.842170943040401e-14
+  },
+  "replayed_samples": 1183,
+  "observed_accel_capacity_min_mps2": 0.8644661943360368,
+  "observed_accel_capacity_max_mps2": 2.37,
+  "observed_altitude_range_m": [
+    350.0,
+    350.0
+  ],
+  "observed_minimum_cas_values": [
+    67.0
+  ],
+  "observed_maximum_cas_values": [
+    163.0
+  ]
+}

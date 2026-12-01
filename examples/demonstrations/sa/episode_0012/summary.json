@@ -1,0 +1,135 @@
+{
+  "kind": "sa",
+  "episode_index": 12,
+  "stream_seed": 92812001,
+  "scene_sha256": "64c7ecd837c441ae53f5b28b9602a0e7f0cdef90b965fd6e5b98bb3f8c8377a4",
+  "metric_means": {
+    "waypoint_reached": 1.0,
+    "intrusion_events": 0.0,
+    "intrusion_time": 0.0,
+    "restricted_area_events": 0.0,
+    "time_in_restricted_area": 0.0,
+    "sector_exit_events": 0.0,
+    "time_outside_sector": 0.0,
+    "flight_time": 1177.0,
+    "total_reward": 0.5778375863560015
+  },
+  "aircraft_metrics": {
+    "KL001": {
+      "total_reward": 0.5778375863560015,
+      "flight_time": 1177.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    }
+  },
+  "arrival_rate": 1.0,
+  "episode_reward": 0.5778375863560015,
+  "mean_flight_time_s": 1177.0,
+  "maximum_flight_time_s": 1177.0,
+  "joint_environment_steps": 118,
+  "individual_aircraft_transitions": 118,
+  "deadlock_aircraft_seconds": 0.0,
+  "deadlock_events": 0,
+  "deadlock_episode": false,
+  "minimum_observed_separation_m": 13343.140244495575,
+  "safety_intervention_fraction": 0.9322033898305084,
+  "authority_probes": 0,
+  "verified_choices": 0,
+  "inference_median_s": 0.2276514000550378,
+  "inference_p95_s": 0.29911133002315177,
+  "parameter_mean": [
+    1.0,
+    1.0,
+    0.0
+  ],
+  "parameter_std": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "parameter_min": [
+    1.0,
+    1.0,
+    0.0
+  ],
+  "parameter_max": [
+    1.0,
+    1.0,
+    0.0
+  ],
+  "actual_obstacles": 5,
+  "configured_obstacles": 5,
+  "episode_limit_s": 3000,
+  "reward_reconciled": true,
+  "wall_seconds": 29.138966500002425,
+  "profile": "SF11000",
+  "variant": "Candidate-PPO",
+  "reward_mode": "stock",
+  "stock_episode_reward": 0.5778375863560015,
+  "safety_episode_reward": 76.46000000000005,
+  "safe_aircraft_fraction": 1.0,
+  "safe_scenario": true,
+  "unsafe_aircraft_fraction": 0.0,
+  "safe_arrival_fraction": 1.0,
+  "separation_violation_aircraft_fraction": 0.0,
+  "max_intrusion_s": 0.0,
+  "max_restricted_s": 0.0,
+  "maximum_obstacle_penetration_m": 0.0,
+  "per_aircraft_minimum_separation_m": {
+    "KL001": 13343.140244495575
+  },
+  "per_aircraft_maximum_penetration_m": {
+    "KL001": 0.0
+  },
+  "stagnation_aircraft_fraction": 0.0,
+  "stagnation_mean_duration_s": 0.0,
+  "emergency_fallback_fraction": 0.07627118644067797,
+  "no_safe_candidate_fraction": 0.07627118644067797,
+  "safer_candidate_rejected_count": 0,
+  "predicted_safe_realized_unsafe_count": 0,
+  "maximum_prediction_endpoint_error_m": 1.0092427447197242e-07,
+  "median_prediction_endpoint_error_m": 0.0,
+  "trace_sampling_seconds": 1,
+  "split": "reused_official_development_panel",
+  "observation_dimension": 109,
+  "r7_profile": "MultiStage",
+  "r7_options": {
+    "horizon": 120,
+    "multistage": true,
+    "guidance": false,
+    "boundary": false,
+    "terminal": false,
+    "passes": 1,
+    "cpa": 120
+  },
+  "planning_horizon_s": 180,
+  "r10_variant": "R10-C",
+  "predictive_horizon": 180,
+  "benchmark_key": "20880c7938a338a3c3d991a00b57a3e95c8c1b58100ac71107462140d5f3cb3f",
+  "benchmark_cost": {
+    "cache_hit": false,
+    "seconds": 0.47814379999181256,
+    "key": "20880c7938a338a3c3d991a00b57a3e95c8c1b58100ac71107462140d5f3cb3f"
+  },
+  "r10_totals": {
+    "decisions": 118,
+    "generated": 3658,
+    "truncated": 0,
+    "overruns": 0,
+    "shadow_probes": 0
+  },
+  "tag": "Candidate-PPO",
+  "panel": "fresh",
+  "training_episode_reward": 5.2261681826284025,
+  "policy_state_dimension": 135,
+  "candidate_feature_dimension": 25,
+  "model_path": "research-source/r28_sa_validation/models/Candidate-PPO.pt",
+  "model_sha256": "5443e398454cfec8aba1b732850ab188420420b92939b00a45051efb11e1b85a",
+  "started_utc": "2026-12-01T03:34:01.585549+00:00",
+  "finished_utc": "2026-12-01T03:34:37.031480+00:00"
+}

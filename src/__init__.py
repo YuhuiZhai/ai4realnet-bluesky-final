@@ -1,0 +1,1 @@
+"""Frozen competition policy package."""

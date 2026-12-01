@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "absolute_machine_paths": [],
+  "credential_patterns": [],
+  "files_over_20MiB": [],
+  "scope": "All publishable text files plus file sizes; excludes Git and ignored generated outputs. Pattern scan is not a universal secrets detector.",
+  "only_model_files": [
+    "models/sa_policy.pt",
+    "models/ma_policy.pt"
+  ]
+}

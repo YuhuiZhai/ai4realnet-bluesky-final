@@ -1,0 +1,681 @@
+{
+  "src/_frozen/r26_extended_final/policy_r19.py": {
+    "original": "submission-runtime/r26_extended_final/policy_r19.py",
+    "original_sha256": "c971ffc728e657c778d4a57830aa46c83114cd38c97195544724bdeeecdad8f8",
+    "packaged_sha256": "c971ffc728e657c778d4a57830aa46c83114cd38c97195544724bdeeecdad8f8",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r26_extended_final/controller_r19.py": {
+    "original": "submission-runtime/r26_extended_final/controller_r19.py",
+    "original_sha256": "b51536ec04f00d1c1751f90332691444eeef5edd74d513397d98197e7b407f9c",
+    "packaged_sha256": "b51536ec04f00d1c1751f90332691444eeef5edd74d513397d98197e7b407f9c",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r18_augmented_coordination/prediction_r18.py": {
+    "original": "submission-runtime/r18_augmented_coordination/prediction_r18.py",
+    "original_sha256": "1ede1ade0ecff572236c05d41587107b74678b667034bc60ce7297d32ced3223",
+    "packaged_sha256": "1ede1ade0ecff572236c05d41587107b74678b667034bc60ce7297d32ced3223",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r7_anticipatory_planning/horizon_controller.py": {
+    "original": "submission-runtime/r7_anticipatory_planning/horizon_controller.py",
+    "original_sha256": "bcd9db3349c9fa0be3213a42b05b3cb9fcdb6211104d981686b4ba7875d32002",
+    "packaged_sha256": "bcd9db3349c9fa0be3213a42b05b3cb9fcdb6211104d981686b4ba7875d32002",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/hierarchical_rl_experiment/geometry.py": {
+    "original": "submission-runtime/hierarchical_rl_experiment/geometry.py",
+    "original_sha256": "7a84f69db1b26b900834998589ac8f76d0a603497fdb54dde5c86e8b6942df3a",
+    "packaged_sha256": "7a84f69db1b26b900834998589ac8f76d0a603497fdb54dde5c86e8b6942df3a",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/hierarchical_rl_experiment/calibrated_predictor.py": {
+    "original": "submission-runtime/hierarchical_rl_experiment/calibrated_predictor.py",
+    "original_sha256": "53389a3c95c9ed800427e50ab1e61751f612a4a7ec36feb0f1b17af7ff20e057",
+    "packaged_sha256": "53389a3c95c9ed800427e50ab1e61751f612a4a7ec36feb0f1b17af7ff20e057",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/rl_control_extension/continuous.py": {
+    "original": "submission-runtime/rl_control_extension/continuous.py",
+    "original_sha256": "aa1eccd1da97056a837c0e1335d5ccc61838d1d57aa167a776adebd578b94beb",
+    "packaged_sha256": "aa1eccd1da97056a837c0e1335d5ccc61838d1d57aa167a776adebd578b94beb",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/hierarchical_rl_experiment/joint.py": {
+    "original": "submission-runtime/hierarchical_rl_experiment/joint.py",
+    "original_sha256": "aff1783bb5b6743e9c7dd8bf6bd1acabc1c4bf2e74d436f98b6cc9028b40410f",
+    "packaged_sha256": "aff1783bb5b6743e9c7dd8bf6bd1acabc1c4bf2e74d436f98b6cc9028b40410f",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/hierarchical_rl_experiment/configurations.py": {
+    "original": "submission-runtime/hierarchical_rl_experiment/configurations.py",
+    "original_sha256": "33a0acb0c3a9e02256cfbfdfd7d9639bd82d06b3b7f3bfbccf2a26f3d926fcc1",
+    "packaged_sha256": "1717d8b42cc9b63a4ea12ceef44019c8453117f4179f3c7ada72034626d0d129",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/hierarchical_rl_experiment/common.py": {
+    "original": "submission-runtime/hierarchical_rl_experiment/common.py",
+    "original_sha256": "41c27c479db76ff48a8254a26c72d89fab37ada0dce7f4c5d8d66497c6b2c943",
+    "packaged_sha256": "962ef131713a51b7ddce8d5d57c442e5c7d6d0721461c92dd4a6f739cb26b108",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/hierarchical_rl_experiment/directional_policy.py": {
+    "original": "submission-runtime/hierarchical_rl_experiment/directional_policy.py",
+    "original_sha256": "2cd648fddd3f62bee3d89da12efbd6df798f3be417fd236fa74313285e772236",
+    "packaged_sha256": "2cd648fddd3f62bee3d89da12efbd6df798f3be417fd236fa74313285e772236",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/hierarchical_rl_experiment/directional_lower.py": {
+    "original": "submission-runtime/hierarchical_rl_experiment/directional_lower.py",
+    "original_sha256": "f35a48b9a78ed2067624970a58d0b5c85f1f46646256f5a99f5d2bb7088eaca9",
+    "packaged_sha256": "f35a48b9a78ed2067624970a58d0b5c85f1f46646256f5a99f5d2bb7088eaca9",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/hierarchical_rl_experiment/directional_kernel.py": {
+    "original": "submission-runtime/hierarchical_rl_experiment/directional_kernel.py",
+    "original_sha256": "8792fc9a1514303e5a4852dcdd0c5f85c47350e71669cbdc93576d2a798e4291",
+    "packaged_sha256": "8792fc9a1514303e5a4852dcdd0c5f85c47350e71669cbdc93576d2a798e4291",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/hierarchical_rl_experiment/priority.py": {
+    "original": "submission-runtime/hierarchical_rl_experiment/priority.py",
+    "original_sha256": "1bf0939f050500c15d8c5b12d7e50897300ca04de091afad3ecab96f9aa3b4c5",
+    "packaged_sha256": "1bf0939f050500c15d8c5b12d7e50897300ca04de091afad3ecab96f9aa3b4c5",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/hierarchical_rl_experiment/planner.py": {
+    "original": "submission-runtime/hierarchical_rl_experiment/planner.py",
+    "original_sha256": "0137693de54b6a2d69b8ef06294e1bc93175f4e97d8cca8c5a01ad70674817c5",
+    "packaged_sha256": "0137693de54b6a2d69b8ef06294e1bc93175f4e97d8cca8c5a01ad70674817c5",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/hierarchical_rl_experiment/fixed_kernel.py": {
+    "original": "submission-runtime/hierarchical_rl_experiment/fixed_kernel.py",
+    "original_sha256": "f38fa3e259e3f01bdb36b7422ae26f55571bd8cab6c8ace6135e7516c8ded4c3",
+    "packaged_sha256": "f38fa3e259e3f01bdb36b7422ae26f55571bd8cab6c8ace6135e7516c8ded4c3",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/hierarchical_rl_experiment/lower.py": {
+    "original": "submission-runtime/hierarchical_rl_experiment/lower.py",
+    "original_sha256": "5a9b4371b1e4b336658cc787cbf83eebd80a59f9654d62582c62f435ae459870",
+    "packaged_sha256": "5a9b4371b1e4b336658cc787cbf83eebd80a59f9654d62582c62f435ae459870",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/hierarchical_rl_experiment/diversity.py": {
+    "original": "submission-runtime/hierarchical_rl_experiment/diversity.py",
+    "original_sha256": "6e7855dbd02a572ef0ab735cc4975d30d1b8f74ed9c50e94cfab01dedbb6c5a6",
+    "packaged_sha256": "6e7855dbd02a572ef0ab735cc4975d30d1b8f74ed9c50e94cfab01dedbb6c5a6",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/hierarchical_rl_experiment/policy.py": {
+    "original": "submission-runtime/hierarchical_rl_experiment/policy.py",
+    "original_sha256": "9cce0997804a62a1d7affbeaf9cb5611c582f3bf408fc3279e2f6d74ec95490f",
+    "packaged_sha256": "9cce0997804a62a1d7affbeaf9cb5611c582f3bf408fc3279e2f6d74ec95490f",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/hierarchical_rl_experiment/motion.py": {
+    "original": "submission-runtime/hierarchical_rl_experiment/motion.py",
+    "original_sha256": "57f4da9004a8122d5afc7d81a43f69cb56158b98ccb69517c6fe9bfd05b0fe07",
+    "packaged_sha256": "57f4da9004a8122d5afc7d81a43f69cb56158b98ccb69517c6fe9bfd05b0fe07",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/official_competition_rl/bootstrap.py": {
+    "original": "submission-runtime/official_competition_rl/bootstrap.py",
+    "original_sha256": "5299fc7e715b4df132e52139bbe5930f9b037d92f567cf68ec7d830b6e2311f9",
+    "packaged_sha256": "4e7f232f6347f0ce4dd563419e61c2ee11902133031f22b4334904111c933920",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/official_competition_rl/single_agent.py": {
+    "original": "submission-runtime/official_competition_rl/single_agent.py",
+    "original_sha256": "c4520132e9a5d98e8b4e1d0680e882a50fcb215afdfaa0811fba7d0ba7b397d9",
+    "packaged_sha256": "43e19d340ced2bead0123c582b4db4623295ec4123b37be51d83a168bed4fdc3",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/r6_safety_first/risk_controller.py": {
+    "original": "submission-runtime/r6_safety_first/risk_controller.py",
+    "original_sha256": "d74345cad91bec60052835bba741344d91865d696a06edd65a7e93578031b369",
+    "packaged_sha256": "d74345cad91bec60052835bba741344d91865d696a06edd65a7e93578031b369",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r6_safety_first/r6_boot.py": {
+    "original": "submission-runtime/r6_safety_first/r6_boot.py",
+    "original_sha256": "6f894ee938af586c9cc07018ae26749bc968f6e9afd9c156c3819bb2aad377ad",
+    "packaged_sha256": "2c21fba88ad767118b8cd66f6c133a4d3c9f67bd9bd1a8d97bbeb827f5ec5e45",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/r52_minimal_geometric_ppo/r52_boot.py": {
+    "original": "submission-runtime/r52_minimal_geometric_ppo/r52_boot.py",
+    "original_sha256": "f164871227afc83fc0def3da4ecc38b1b554b278600f407eceb6557ab6c4b392",
+    "packaged_sha256": "f164871227afc83fc0def3da4ecc38b1b554b278600f407eceb6557ab6c4b392",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r51_interaction_ppo/r51_boot.py": {
+    "original": "submission-runtime/r51_interaction_ppo/r51_boot.py",
+    "original_sha256": "37ccf8430f8b2547f658bf116e4e8f65f896ae2776ce95585361f9210707b044",
+    "packaged_sha256": "37ccf8430f8b2547f658bf116e4e8f65f896ae2776ce95585361f9210707b044",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/official_competition_rl/robust_io.py": {
+    "original": "submission-runtime/official_competition_rl/robust_io.py",
+    "original_sha256": "147ae5f4840d509b8f199afdadffda6316cbb0b59aceb6a8f38f311edbf7c610",
+    "packaged_sha256": "147ae5f4840d509b8f199afdadffda6316cbb0b59aceb6a8f38f311edbf7c610",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r7_anticipatory_planning/r7_boot.py": {
+    "original": "submission-runtime/r7_anticipatory_planning/r7_boot.py",
+    "original_sha256": "9eff13ff691e7e3f0374e4a1021ef6aa2e133e872ea3fcf8ba90c84b902eedda",
+    "packaged_sha256": "edcafbbf6b1957ee0bf5d25629d396af1b4d87e3793c222aca208f6b3ab3e44a",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/r9_predictive_speed/speed_model.py": {
+    "original": "submission-runtime/r9_predictive_speed/speed_model.py",
+    "original_sha256": "8d87c73830548ba52b69cfb3d769a2701349f6bf137b8b21a31030b201efb4b8",
+    "packaged_sha256": "8d87c73830548ba52b69cfb3d769a2701349f6bf137b8b21a31030b201efb4b8",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r9_predictive_speed/r9_boot.py": {
+    "original": "submission-runtime/r9_predictive_speed/r9_boot.py",
+    "original_sha256": "916f54062013d8108e4d08cf6fd6d341bba5f6b159a93997e39ff291979c27b5",
+    "packaged_sha256": "d3f51cea3cff2a2efb38471a926d0bfe2ddbbc4517c9459c88c144dd0990a48c",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/r8_shortest_path/r8_boot.py": {
+    "original": "submission-runtime/r8_shortest_path/r8_boot.py",
+    "original_sha256": "4eb62e5a08813bc06414ad59e2df18d5535cb5d9db0af9d1994ea59435384b2e",
+    "packaged_sha256": "7dc0756c463d18810a7de620bbae87fef63189cce464954298dd2ebb4e39f4f8",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/r18_augmented_coordination/r18_boot.py": {
+    "original": "submission-runtime/r18_augmented_coordination/r18_boot.py",
+    "original_sha256": "15fd4d69ec083dfa41ea532cca8208c1d9dbc659948cc3555c172695bc007ec6",
+    "packaged_sha256": "957b435c85a5194bb8767c1d568092f061acd36ad847e801cc5ad5a468ba1345",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/r17_dynamic_coordination/r17_boot.py": {
+    "original": "submission-runtime/r17_dynamic_coordination/r17_boot.py",
+    "original_sha256": "3ec85b8a4c6a638ccbe7929a151f7b50f9fcf07d930372d8e68109fb8bc2b7c3",
+    "packaged_sha256": "7c6bf5c91273dd0de9892cdc635217e5ecc11db517fa44e19635b8fe736fab65",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/r16_hard_navigation/r16_boot.py": {
+    "original": "submission-runtime/r16_hard_navigation/r16_boot.py",
+    "original_sha256": "962c7c3af3f13016170c68305a93a40a2ea683c7977cf40934864de476a67f1f",
+    "packaged_sha256": "3d54e82a5a05c384bd2447546ba5cf3aaf6faba7431ee3fbd7ec4c3bcbcb975d",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/r15_geometry_authority/r15_boot.py": {
+    "original": "submission-runtime/r15_geometry_authority/r15_boot.py",
+    "original_sha256": "4b99d913061b7f7e6efbeb5609f26b9a2ebd6ae60e176a94f3871e9576eb2d41",
+    "packaged_sha256": "dd26ab55db369ee426ad6ee1b11b160bea08359adbb7c91696a44af4896c5c30",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/r10_joint_heading_speed/r10_boot.py": {
+    "original": "submission-runtime/r10_joint_heading_speed/r10_boot.py",
+    "original_sha256": "f50763e9a5b39469e2e65a021afe828d0eb4686f4bf719149e2747edf15b6e5b",
+    "packaged_sha256": "3d4a680c6ada71509c8fccac83570797265cf1f9407f6f131be10faa0f3355dd",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/r18_augmented_coordination/augmentation_r18.py": {
+    "original": "submission-runtime/r18_augmented_coordination/augmentation_r18.py",
+    "original_sha256": "db869ec892d01582451653542f7f8c14b60c9daf0ca27fd776e8bebc5936858a",
+    "packaged_sha256": "db869ec892d01582451653542f7f8c14b60c9daf0ca27fd776e8bebc5936858a",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r10_joint_heading_speed/controller_r10.py": {
+    "original": "submission-runtime/r10_joint_heading_speed/controller_r10.py",
+    "original_sha256": "16125df069083befe745e1a437093e21f14c74c30cba15d3b2b4b09f269de10a",
+    "packaged_sha256": "16125df069083befe745e1a437093e21f14c74c30cba15d3b2b4b09f269de10a",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r9_predictive_speed/controller_r9.py": {
+    "original": "submission-runtime/r9_predictive_speed/controller_r9.py",
+    "original_sha256": "5e6fc2931c0ec4286153f1c9c1f891d7b4e48a880b5b90ae3a22c11be30b4c86",
+    "packaged_sha256": "5e6fc2931c0ec4286153f1c9c1f891d7b4e48a880b5b90ae3a22c11be30b4c86",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r15_geometry_authority/geometry_r15.py": {
+    "original": "submission-runtime/r15_geometry_authority/geometry_r15.py",
+    "original_sha256": "198c7c54b033492e107565d7611215f9380a0910571d670c9b1952724a24b000",
+    "packaged_sha256": "198c7c54b033492e107565d7611215f9380a0910571d670c9b1952724a24b000",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r18_augmented_coordination/controller_r18.py": {
+    "original": "submission-runtime/r18_augmented_coordination/controller_r18.py",
+    "original_sha256": "69324f4992ef9ade1aa72329389b0ecd26fac838cf132adccdbad89070dd6193",
+    "packaged_sha256": "69324f4992ef9ade1aa72329389b0ecd26fac838cf132adccdbad89070dd6193",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r16_hard_navigation/controller_r16.py": {
+    "original": "submission-runtime/r16_hard_navigation/controller_r16.py",
+    "original_sha256": "9e5f762e6f570b464094846474fa98eaa314b480c63a10fbb9181f016024a50c",
+    "packaged_sha256": "9e5f762e6f570b464094846474fa98eaa314b480c63a10fbb9181f016024a50c",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r16_hard_navigation/navigation_r16.py": {
+    "original": "submission-runtime/r16_hard_navigation/navigation_r16.py",
+    "original_sha256": "4f98764811f49b8450873e8071d4ae073e6cec28d4614dcfc041a577220d25bc",
+    "packaged_sha256": "4f98764811f49b8450873e8071d4ae073e6cec28d4614dcfc041a577220d25bc",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r8_shortest_path/benchmark.py": {
+    "original": "submission-runtime/r8_shortest_path/benchmark.py",
+    "original_sha256": "88acfdcba35aa8d8ac5a89b65d2ebf34c66e60589c8edca947ae3ed1bcfc8f25",
+    "packaged_sha256": "389edd9b384e859844855dd86738a51f0566bd464699876fc0c31808de7b1a8e",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/r8_shortest_path/navigation_r8.py": {
+    "original": "submission-runtime/r8_shortest_path/navigation_r8.py",
+    "original_sha256": "db5b19ccb545523230430dc476f31fa1b1b103773927ea61b57cbdf1f7f2d028",
+    "packaged_sha256": "db5b19ccb545523230430dc476f31fa1b1b103773927ea61b57cbdf1f7f2d028",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r15_geometry_authority/controller_r15.py": {
+    "original": "submission-runtime/r15_geometry_authority/controller_r15.py",
+    "original_sha256": "c3ad60cf07d2b964debc8452c9f02665ff56ddf38eecdefa015651af70f20f73",
+    "packaged_sha256": "c3ad60cf07d2b964debc8452c9f02665ff56ddf38eecdefa015651af70f20f73",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r15_geometry_authority/environment_r15.py": {
+    "original": "submission-runtime/r15_geometry_authority/environment_r15.py",
+    "original_sha256": "8cbc2b632b6f302c0c1b63f082ca91e693e3769ec402cf8839e778c268261ad9",
+    "packaged_sha256": "8cbc2b632b6f302c0c1b63f082ca91e693e3769ec402cf8839e778c268261ad9",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r10_joint_heading_speed/environment_r10.py": {
+    "original": "submission-runtime/r10_joint_heading_speed/environment_r10.py",
+    "original_sha256": "eebfd9503921ccacec6e6dddfbcd1c5d88f6836e3c7251caa0b16d9f3044998b",
+    "packaged_sha256": "eebfd9503921ccacec6e6dddfbcd1c5d88f6836e3c7251caa0b16d9f3044998b",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r7_anticipatory_planning/environment_r7.py": {
+    "original": "submission-runtime/r7_anticipatory_planning/environment_r7.py",
+    "original_sha256": "07d4ebd66b4e9c99569eafa0013d8089d2059b273739b317dd79c1d39161a7c6",
+    "packaged_sha256": "07d4ebd66b4e9c99569eafa0013d8089d2059b273739b317dd79c1d39161a7c6",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r7_anticipatory_planning/navigation.py": {
+    "original": "submission-runtime/r7_anticipatory_planning/navigation.py",
+    "original_sha256": "9a945b0fb28d9d39e26eb7a0c233e159d8c2d4f590ae1893dd5be057e9b8ec27",
+    "packaged_sha256": "9a945b0fb28d9d39e26eb7a0c233e159d8c2d4f590ae1893dd5be057e9b8ec27",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r6_safety_first/r6_environment.py": {
+    "original": "submission-runtime/r6_safety_first/r6_environment.py",
+    "original_sha256": "27d5577eaf2ff7592c6aa998ac0032729c9558410a8e0a8da4c1cfbe9e19a241",
+    "packaged_sha256": "27d5577eaf2ff7592c6aa998ac0032729c9558410a8e0a8da4c1cfbe9e19a241",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/hierarchical_rl_experiment/run_experiments.py": {
+    "original": "submission-runtime/hierarchical_rl_experiment/run_experiments.py",
+    "original_sha256": "228ec8434ef77203688dc7ca383edee83e70452ffecb0e60ab3e0ee0c567c668",
+    "packaged_sha256": "6c983eb860bd3b5a638b67076904d43077abcbd2cf4d24334acd8b8ab0713d79",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/r52_minimal_geometric_ppo/compact_observation.py": {
+    "original": "submission-runtime/r52_minimal_geometric_ppo/compact_observation.py",
+    "original_sha256": "66c4fe07c9f7134627840acf0179f2a01c88e3d5553af4f8067fc242af7786fa",
+    "packaged_sha256": "66c4fe07c9f7134627840acf0179f2a01c88e3d5553af4f8067fc242af7786fa",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/official_competition_rl/environment.py": {
+    "original": "submission-runtime/official_competition_rl/environment.py",
+    "original_sha256": "7aee36166dd8d7004ad5c69fc53f831e3ae3d1a6279c2437e365d828335d9f86",
+    "packaged_sha256": "7aee36166dd8d7004ad5c69fc53f831e3ae3d1a6279c2437e365d828335d9f86",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/hierarchical_rl_experiment/scenes.py": {
+    "original": "submission-runtime/hierarchical_rl_experiment/scenes.py",
+    "original_sha256": "1d9269c293d9d5ad2688bc00fa1591a568e50bafd867c2f79d47b1b45255faec",
+    "packaged_sha256": "e07d723cc5c437fa090535deb073a8f4bcbcb70cd9c164cf38e5f04056c198ac",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/r26_extended_final/r19_boot.py": {
+    "original": "submission-runtime/r26_extended_final/r19_boot.py",
+    "original_sha256": "4785f7eb2f76ee65be9006b81730f32229ee7660c12503647b57e6b592548fef",
+    "packaged_sha256": "07add08203a6375782c271402bd2e5b3b6927f2a3f53499354d232529f7e109a",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/r28_sa_validation/policy_r27.py": {
+    "original": "submission-runtime/r28_sa_validation/policy_r27.py",
+    "original_sha256": "da99ffe09f7f53c21b4c8f8679ee5858a871c2dc601dba56d486a3a0f2d8bb60",
+    "packaged_sha256": "da99ffe09f7f53c21b4c8f8679ee5858a871c2dc601dba56d486a3a0f2d8bb60",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r28_sa_validation/controller_r27.py": {
+    "original": "submission-runtime/r28_sa_validation/controller_r27.py",
+    "original_sha256": "f54fa770fca0a72642a146b00991356880b61606485f1ffb0368c44ce5290af7",
+    "packaged_sha256": "f54fa770fca0a72642a146b00991356880b61606485f1ffb0368c44ce5290af7",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r28_sa_validation/r27_boot.py": {
+    "original": "submission-runtime/r28_sa_validation/r27_boot.py",
+    "original_sha256": "f837ba6346dc1e736c3fee9b9a6eded11f3d33d272cce0ff3d38838db489bd68",
+    "packaged_sha256": "fd54a26fbe7ddd7b25fde835e270bc3f0d63ec4c387f600d907efcad73a200d6",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/r26_extended_final/environment_r19.py": {
+    "original": "submission-runtime/r26_extended_final/environment_r19.py",
+    "original_sha256": "96358a49f46502f60bea90daf4089693d5f5aea893f2af6b3a5ed8867c5d3a29",
+    "packaged_sha256": "d989c47e4523ff5e34b8e7e25d41e6ee8c1495760f4984aaed68c4940c64524c",
+    "changed": true,
+    "reason": "Portable imports, cache/output routing or removal of unused experiment entry points/configurations. Numerical functions retained; selected controllers/scorers unchanged."
+  },
+  "src/_frozen/r18_augmented_coordination/native_observer.py": {
+    "original": "submission-runtime/r18_augmented_coordination/native_observer.py",
+    "original_sha256": "22bcdd6703e50901cf22a804bcb1f4ee2ea85be2d8889571b46a3524af18608c",
+    "packaged_sha256": "22bcdd6703e50901cf22a804bcb1f4ee2ea85be2d8889571b46a3524af18608c",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/r28_sa_validation/environment_r27.py": {
+    "original": "submission-runtime/r28_sa_validation/environment_r27.py",
+    "original_sha256": "95d494b1fbb1429015196e65736a7e9fc49e5f9e77ef62415ccb3757a840e04b",
+    "packaged_sha256": "95d494b1fbb1429015196e65736a7e9fc49e5f9e77ef62415ccb3757a840e04b",
+    "changed": false,
+    "reason": "Unchanged dependency of selected policies."
+  },
+  "src/_frozen/bluesky-gym/LICENSE": {
+    "original": "upstream/LICENSE",
+    "original_sha256": "c192ce7b565af253b068de1aaa4c3227b4a8a67bfaf26f4ccfe81b11681247b3",
+    "packaged_sha256": "c192ce7b565af253b068de1aaa4c3227b4a8a67bfaf26f4ccfe81b11681247b3",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_gym/__init__.py": {
+    "original": "upstream/bluesky_gym/__init__.py",
+    "original_sha256": "6b733fa4490d7f24b5e7af97d696a29872d47509ae5c9d8e9784baaebd0a8bb4",
+    "packaged_sha256": "6b733fa4490d7f24b5e7af97d696a29872d47509ae5c9d8e9784baaebd0a8bb4",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_gym/envs/__init__.py": {
+    "original": "upstream/bluesky_gym/envs/__init__.py",
+    "original_sha256": "67493533a0a4df17fcb9a0babf0d1b23380d378994bb6c3fdc232e63d803c8dd",
+    "packaged_sha256": "67493533a0a4df17fcb9a0babf0d1b23380d378994bb6c3fdc232e63d803c8dd",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_gym/envs/common/functions.py": {
+    "original": "upstream/bluesky_gym/envs/common/functions.py",
+    "original_sha256": "77c925f5f14a183fb12479235b814be3f4238380d65542649c95f6f160399faf",
+    "packaged_sha256": "77c925f5f14a183fb12479235b814be3f4238380d65542649c95f6f160399faf",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_gym/envs/common/polygon_generator.py": {
+    "original": "upstream/bluesky_gym/envs/common/polygon_generator.py",
+    "original_sha256": "416c6fc9852704b0f17900940ad7f31732d8ee5b8fc79309295a5d3589d0f334",
+    "packaged_sha256": "416c6fc9852704b0f17900940ad7f31732d8ee5b8fc79309295a5d3589d0f334",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_gym/envs/common/screen_dummy.py": {
+    "original": "upstream/bluesky_gym/envs/common/screen_dummy.py",
+    "original_sha256": "63f78ee0e9a5ca21e1a92873ad4becfe4dd733ae12414796d0f80f8e1a472fd9",
+    "packaged_sha256": "63f78ee0e9a5ca21e1a92873ad4becfe4dd733ae12414796d0f80f8e1a472fd9",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_gym/envs/competition_env.py": {
+    "original": "upstream/bluesky_gym/envs/competition_env.py",
+    "original_sha256": "7938d9c2ba98e790846567c801217957c25f1b3675103785ad61a56e20753df0",
+    "packaged_sha256": "7938d9c2ba98e790846567c801217957c25f1b3675103785ad61a56e20753df0",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_gym/envs/descent_env.py": {
+    "original": "upstream/bluesky_gym/envs/descent_env.py",
+    "original_sha256": "68ce42a9b97fd4c6302207c0a174bd4c3a0ebab9aa403867c4f4a583e061bcbd",
+    "packaged_sha256": "68ce42a9b97fd4c6302207c0a174bd4c3a0ebab9aa403867c4f4a583e061bcbd",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_gym/envs/horizontal_cr_env.py": {
+    "original": "upstream/bluesky_gym/envs/horizontal_cr_env.py",
+    "original_sha256": "369f26ad76e15c59c0ce919da0660b67fffe851aaaefb8b327cd5b537874ceb9",
+    "packaged_sha256": "369f26ad76e15c59c0ce919da0660b67fffe851aaaefb8b327cd5b537874ceb9",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_gym/envs/merge_env.py": {
+    "original": "upstream/bluesky_gym/envs/merge_env.py",
+    "original_sha256": "3c0d2e6caee0e7c35c285a2ea3a8dd4eeb1e38be4509d9a377167bff7f21b596",
+    "packaged_sha256": "3c0d2e6caee0e7c35c285a2ea3a8dd4eeb1e38be4509d9a377167bff7f21b596",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_gym/envs/plan_waypoint_env.py": {
+    "original": "upstream/bluesky_gym/envs/plan_waypoint_env.py",
+    "original_sha256": "166233b9cc1018a7456a5fdd8332ed33bdd43bb6361470dfb8a38729736ba4fc",
+    "packaged_sha256": "166233b9cc1018a7456a5fdd8332ed33bdd43bb6361470dfb8a38729736ba4fc",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_gym/envs/sector_cr_env.py": {
+    "original": "upstream/bluesky_gym/envs/sector_cr_env.py",
+    "original_sha256": "2b69fba41f17c80b8ad4af36cb592b06c42c73d22832d1a989684ef4bde162ba",
+    "packaged_sha256": "2b69fba41f17c80b8ad4af36cb592b06c42c73d22832d1a989684ef4bde162ba",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_gym/envs/static_obstacle_env.py": {
+    "original": "upstream/bluesky_gym/envs/static_obstacle_env.py",
+    "original_sha256": "40d22e965514bf899f6dce2fb7535a83f4ba21426a52ce84b992ed83420943a8",
+    "packaged_sha256": "40d22e965514bf899f6dce2fb7535a83f4ba21426a52ce84b992ed83420943a8",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_gym/envs/vertical_cr_env.py": {
+    "original": "upstream/bluesky_gym/envs/vertical_cr_env.py",
+    "original_sha256": "50e93dd58495fff5f04e5c61a0b1784d464c1b833a2d548db6afdf66dd0e2870",
+    "packaged_sha256": "50e93dd58495fff5f04e5c61a0b1784d464c1b833a2d548db6afdf66dd0e2870",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_gym/utils/__init__.py": {
+    "original": "upstream/bluesky_gym/utils/__init__.py",
+    "original_sha256": "22421d7ed2651c383a4ff4c49e58c988a4a0a1138be0961fdca02338746b7800",
+    "packaged_sha256": "22421d7ed2651c383a4ff4c49e58c988a4a0a1138be0961fdca02338746b7800",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_gym/utils/logger.py": {
+    "original": "upstream/bluesky_gym/utils/logger.py",
+    "original_sha256": "f19e37c45d616f745d198222f509e39328e90dfd714b619c1c9b28218acee522",
+    "packaged_sha256": "f19e37c45d616f745d198222f509e39328e90dfd714b619c1c9b28218acee522",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_gym/wrappers/uncertainty.py": {
+    "original": "upstream/bluesky_gym/wrappers/uncertainty.py",
+    "original_sha256": "bf7de61c07e5a9e90062be31710efca46c0db733416c4ee7f4024536bace97fc",
+    "packaged_sha256": "bf7de61c07e5a9e90062be31710efca46c0db733416c4ee7f4024536bace97fc",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_gym/wrappers/wind.py": {
+    "original": "upstream/bluesky_gym/wrappers/wind.py",
+    "original_sha256": "2a6ca1ce7a50b79507fd987c5ca79ff8393d56cc4399a19c3c08370a6c59f453",
+    "packaged_sha256": "2a6ca1ce7a50b79507fd987c5ca79ff8393d56cc4399a19c3c08370a6c59f453",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_zoo/__init__.py": {
+    "original": "upstream/bluesky_zoo/__init__.py",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_zoo/competition/__init__.py": {
+    "original": "upstream/bluesky_zoo/competition/__init__.py",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_zoo/competition/competition.py": {
+    "original": "upstream/bluesky_zoo/competition/competition.py",
+    "original_sha256": "3c99ad803db202f42bce9885f54b93cb0013925c834a111b9d3136687d19915f",
+    "packaged_sha256": "3c99ad803db202f42bce9885f54b93cb0013925c834a111b9d3136687d19915f",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_zoo/competition_v0.py": {
+    "original": "upstream/bluesky_zoo/competition_v0.py",
+    "original_sha256": "69f399f240458a1adb41fed6b42a966b454b5bf9ff181003c2a8d2ed4f277719",
+    "packaged_sha256": "69f399f240458a1adb41fed6b42a966b454b5bf9ff181003c2a8d2ed4f277719",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_zoo/sector_cr/__init__.py": {
+    "original": "upstream/bluesky_zoo/sector_cr/__init__.py",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_zoo/sector_cr/sector_cr.py": {
+    "original": "upstream/bluesky_zoo/sector_cr/sector_cr.py",
+    "original_sha256": "7d468fe354d86a3af2606a094740596197d5080709ed68dcd78dad48ba3011c5",
+    "packaged_sha256": "7d468fe354d86a3af2606a094740596197d5080709ed68dcd78dad48ba3011c5",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/bluesky_zoo/sector_cr_v0.py": {
+    "original": "upstream/bluesky_zoo/sector_cr_v0.py",
+    "original_sha256": "436537fbfce45e6d804e2dc037b09ded2d3b86f5a11c5e3b74c1ca22d0568ce9",
+    "packaged_sha256": "436537fbfce45e6d804e2dc037b09ded2d3b86f5a11c5e3b74c1ca22d0568ce9",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/core/__init__.py": {
+    "original": "upstream/core/__init__.py",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/core/actions.py": {
+    "original": "upstream/core/actions.py",
+    "original_sha256": "81a720c03a961d4e721379fd80083e2d348b727d98c9b501fa6333c91f34ecd1",
+    "packaged_sha256": "81a720c03a961d4e721379fd80083e2d348b727d98c9b501fa6333c91f34ecd1",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/core/observations.py": {
+    "original": "upstream/core/observations.py",
+    "original_sha256": "54035c7b3fabc21a2739b9644abfb5f8b4d11931bf4d16af3283867fe12928db",
+    "packaged_sha256": "54035c7b3fabc21a2739b9644abfb5f8b4d11931bf4d16af3283867fe12928db",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/core/rendering.py": {
+    "original": "upstream/core/rendering.py",
+    "original_sha256": "5c6f319b601feae7bfdc193648a87f4f2132f85a8a4596eca88bb0c571c5f781",
+    "packaged_sha256": "5c6f319b601feae7bfdc193648a87f4f2132f85a8a4596eca88bb0c571c5f781",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/core/scenario.py": {
+    "original": "upstream/core/scenario.py",
+    "original_sha256": "9788945d05ada883980e521d134977bbcf0ba55e67b87c94fedd85c624570e69",
+    "packaged_sha256": "9788945d05ada883980e521d134977bbcf0ba55e67b87c94fedd85c624570e69",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/core/tools.py": {
+    "original": "upstream/core/tools.py",
+    "original_sha256": "a3afc64c256b41b436213d6bd1f8815a638a4aecae70bbbccd28abba732d999f",
+    "packaged_sha256": "a3afc64c256b41b436213d6bd1f8815a638a4aecae70bbbccd28abba732d999f",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/pyproject.toml": {
+    "original": "upstream/pyproject.toml",
+    "original_sha256": "a7d47015e634a1f4ea6603d09df31de78ce5a4963e513be909e947fc2abdf593",
+    "packaged_sha256": "a7d47015e634a1f4ea6603d09df31de78ce5a4963e513be909e947fc2abdf593",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/bluesky-gym/scripts/evaluate_competition.py": {
+    "original": "upstream/scripts/evaluate_competition.py",
+    "original_sha256": "b494cf7c8beb6e5c85307d00a13242f1c46877771686b077a197222f1c40d8ab",
+    "packaged_sha256": "b494cf7c8beb6e5c85307d00a13242f1c46877771686b077a197222f1c40d8ab",
+    "changed": false,
+    "reason": "Official native environment/import dependency or evaluation harness."
+  },
+  "src/_frozen/r8_speed_diagnostics/checks/native_specs_sa.json": {
+    "original": "submission-configuration/native_specs_sa.json",
+    "original_sha256": "0de7c8db0f6d68fbedbc41088ae4b4f266ec98d0bffc17b7d725365cf7c0bc20",
+    "packaged_sha256": "0de7c8db0f6d68fbedbc41088ae4b4f266ec98d0bffc17b7d725365cf7c0bc20",
+    "changed": false,
+    "reason": "Native speed/performance calibration used by the frozen predictor."
+  },
+  "src/_frozen/r8_speed_diagnostics/checks/native_specs_ma.json": {
+    "original": "submission-configuration/native_specs_ma.json",
+    "original_sha256": "bc0116a3c73ab0bc9cb6f9314db0fff12573179e8043e36dd8a0a4e5e3fc5532",
+    "packaged_sha256": "bc0116a3c73ab0bc9cb6f9314db0fff12573179e8043e36dd8a0a4e5e3fc5532",
+    "changed": false,
+    "reason": "Native speed/performance calibration used by the frozen predictor."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "started_utc": "2026-12-01T03:39:32.015195+00:00",
+  "variant": "Candidate-PPO",
+  "scene_sha256": "d64068eef1f91ff18f3292a7f505e81806198786934a406868f2d7756fcf1a90",
+  "stream": 92812001,
+  "episode": 96,
+  "model_sha256": "5443e398454cfec8aba1b732850ab188420420b92939b00a45051efb11e1b85a",
+  "source_hashes": {
+    "controller_r27.py": "f54fa770fca0a72642a146b00991356880b61606485f1ffb0368c44ce5290af7",
+    "environment_r27.py": "95d494b1fbb1429015196e65736a7e9fc49e5f9e77ef62415ccb3757a840e04b",
+    "policy_r27.py": "da99ffe09f7f53c21b4c8f8679ee5858a871c2dc601dba56d486a3a0f2d8bb60"
+  },
+  "native_config": {
+    "n_intruders": 10,
+    "n_obstacles": 5,
+    "episode_time_limit": 3000.0,
+    "action_frequency": 10,
+    "sim_dt": 1,
+    "intrusion_distance": 5.0,
+    "distance_margin": 5.0,
+    "d_speed": 6.666666666666667
+  },
+  "no_training": true
+}

@@ -1,0 +1,13 @@
+{
+  "original_seed": 2801,
+  "state_before_reported_comparison": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 277089957197230879970394013413489841784,
+      "inc": 322551519312377675422469642986294152553
+    },
+    "has_uint32": 0,
+    "uinteger": 2719693431
+  },
+  "reason": "Exact continuing RNG state from the original paired analysis; avoids packaging unrelated comparison data."
+}

@@ -1,0 +1,23 @@
+{
+  "track": "ma",
+  "policy": {
+    "source": "historical-source/R19-C.pt",
+    "model": "models/ma_policy.pt",
+    "sha256": "6b50244908b764ce53f113f0cf550d50686e9aa6dd5ac842e58d85d29a27a934",
+    "trained_transitions": 5120,
+    "continuous_refinement": false
+  },
+  "canonical": {
+    "seed": 42,
+    "scenarios": 1000
+  },
+  "research": {
+    "seed": 87126001,
+    "scenarios": 100
+  },
+  "decision_seconds": 10,
+  "native_sample_seconds": 1,
+  "timeout_seconds": 3000,
+  "controlled_aircraft": 10,
+  "scripted_aircraft": 0
+}

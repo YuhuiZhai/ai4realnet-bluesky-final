@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "kind": "sa",
+  "panels": {
+    "canonical": {
+      "seed": 42,
+      "scenarios": 1000,
+      "all_fingerprints_match": true
+    },
+    "research": {
+      "seed": 92812001,
+      "scenarios": 100,
+      "all_fingerprints_match": true
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "steps": 5120,
+  "tag": "C_005120",
+  "model": "models/ma_policy.pt",
+  "safe": 20.0,
+  "arrivals": 20.0,
+  "exposure": 0.0,
+  "system_time": 28569.0,
+  "official_reward": -0.02606560482241295,
+  "utc": "2026-11-30T05:10:34.424594+00:00",
+  "selected_sha256": "6b50244908b764ce53f113f0cf550d50686e9aa6dd5ac842e58d85d29a27a934",
+  "selection_data": "development MA13 and MA20 only; initial checkpoint is a diagnostic reference, final learned-model eligibility requires at least one PPO update",
+  "ranking": [
+    "maximize safe arrivals",
+    "maximize arrivals",
+    "minimize exposure",
+    "minimize system flight time",
+    "earlier checkpoint"
+  ]
+}

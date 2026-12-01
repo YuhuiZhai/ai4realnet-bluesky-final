@@ -1,0 +1,154 @@
+{
+  "scene_sha256": "26bf0ae772d48ae79fd0346d138d3c78b314d21350c13fcdc4f5a30d709e4c78",
+  "model_sha256": "5443e398454cfec8aba1b732850ab188420420b92939b00a45051efb11e1b85a",
+  "original_complete": true,
+  "packaged_complete": true,
+  "checks": {
+    "saved_pool_inference.npz": {
+      "actions": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "log_probs": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "values": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "entropy": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "residual": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "prior": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "probabilities": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "choice": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "counts": {
+        "same_shape": true,
+        "exact_equal": true
+      }
+    },
+    "prediction.npz": {
+      "x_0": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "x_1": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "x_2": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "x_3": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "x_4_path": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "x_4_heading": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "x_4_speed": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "x_4_dt": {
+        "same_shape": true,
+        "exact_equal": true
+      },
+      "x_4_commands": {
+        "same_shape": true,
+        "exact_equal": true
+      }
+    },
+    "candidate_pools.npz": {
+      "global_state": {
+        "same_shape": true,
+        "exact_equal": true,
+        "compared_decisions": 93,
+        "equal_decisions": 93,
+        "initial_decision_equal": true
+      },
+      "candidates": {
+        "same_shape": true,
+        "exact_equal": true,
+        "compared_decisions": 93,
+        "equal_decisions": 93,
+        "initial_decision_equal": true
+      },
+      "mask": {
+        "same_shape": true,
+        "exact_equal": true,
+        "compared_decisions": 93,
+        "equal_decisions": 93,
+        "initial_decision_equal": true
+      },
+      "prior": {
+        "same_shape": true,
+        "exact_equal": true,
+        "compared_decisions": 93,
+        "equal_decisions": 93,
+        "initial_decision_equal": true
+      },
+      "actions": {
+        "same_shape": true,
+        "exact_equal": true,
+        "compared_decisions": 93,
+        "equal_decisions": 93,
+        "initial_decision_equal": true
+      }
+    }
+  },
+  "native_metrics_equal": true,
+  "native_metrics_original": {
+    "KL001": {
+      "total_reward": 0.7276346760615611,
+      "flight_time": 928.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    }
+  },
+  "native_metrics_packaged": {
+    "KL001": {
+      "total_reward": 0.7276346760615611,
+      "flight_time": 928.0,
+      "waypoint_reached": 1,
+      "intrusion_events": 0,
+      "intrusion_time": 0.0,
+      "sector_exit_events": 0,
+      "time_outside_sector": 0.0,
+      "restricted_area_events": 0,
+      "time_in_restricted_area": 0.0
+    }
+  },
+  "native_trajectory_equal": true,
+  "no_external_research_imports": true,
+  "native_commands_equal": true,
+  "fixed_input_math_and_inference_passed": true,
+  "full_execution_equal": true,
+  "interpretation": "Exact fixed-input predictor/inference parity is required. Candidate search retains the original wall-clock guards; any execution differences are explicitly reported."
+}

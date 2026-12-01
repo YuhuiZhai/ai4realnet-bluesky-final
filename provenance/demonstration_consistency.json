@@ -1,0 +1,143 @@
+{
+  "passed": true,
+  "scenarios": [
+    {
+      "track": "sa",
+      "episode": 40,
+      "scene_sha256": "158703104a30dd19c7860ca37fd37730e2179d3ca7d06d2662488f292ce2829d",
+      "model_sha256": "5443e398454cfec8aba1b732850ab188420420b92939b00a45051efb11e1b85a",
+      "native_trace_sha256": "63c79cb0343d81c0c69b21f5659114e5ecd93c7680a405462f328d8bc2c4f49c",
+      "submitted_video": "SA_01_scenario_0040.mp4",
+      "submitted_video_sha256": "5f9bb00f0280a1f4eb726c74e9cc1bfd075cd00d5397f515836574730a8a7bf9",
+      "safety_equal": true,
+      "fps": 20,
+      "seconds": 18.0
+    },
+    {
+      "track": "sa",
+      "episode": 93,
+      "scene_sha256": "fc39db7c9f06a3c01b9ebb34aa6922bd1ff9eb106299761bd5c62a12850f9e63",
+      "model_sha256": "5443e398454cfec8aba1b732850ab188420420b92939b00a45051efb11e1b85a",
+      "native_trace_sha256": "3f9262ae79b378980cbffdcdcb566867d0d66e504f685ad306acf4181d1d9108",
+      "submitted_video": "SA_02_scenario_0093.mp4",
+      "submitted_video_sha256": "fef574cd72cc3091ffb65eb25d308ad7128b83f3e19289a7c090733bdd7fdf98",
+      "safety_equal": true,
+      "fps": 20,
+      "seconds": 18.0
+    },
+    {
+      "track": "sa",
+      "episode": 12,
+      "scene_sha256": "64c7ecd837c441ae53f5b28b9602a0e7f0cdef90b965fd6e5b98bb3f8c8377a4",
+      "model_sha256": "5443e398454cfec8aba1b732850ab188420420b92939b00a45051efb11e1b85a",
+      "native_trace_sha256": "328a9523e3ef1562454a99d992536774126f9c687ea578bdd35a337fcd4cc9e7",
+      "submitted_video": "SA_03_scenario_0012.mp4",
+      "submitted_video_sha256": "3a46f8a457f11684d67bf176093e66ddf038c52cccc24b4c6c9620e45feab3eb",
+      "safety_equal": true,
+      "fps": 20,
+      "seconds": 18.0
+    },
+    {
+      "track": "sa",
+      "episode": 96,
+      "scene_sha256": "d64068eef1f91ff18f3292a7f505e81806198786934a406868f2d7756fcf1a90",
+      "model_sha256": "5443e398454cfec8aba1b732850ab188420420b92939b00a45051efb11e1b85a",
+      "native_trace_sha256": "fbca45afb3d39d05b01eaa4cfb6698c39546611a95f9fdc4760a6efa4f6bf948",
+      "submitted_video": "SA_04_scenario_0096.mp4",
+      "submitted_video_sha256": "810c40daf410faf2b35d8290f682345d99a429a2fae9d497f8a90b819f1d9863",
+      "safety_equal": true,
+      "fps": 20,
+      "seconds": 18.0
+    },
+    {
+      "track": "sa",
+      "episode": 60,
+      "scene_sha256": "4d490db6004ad092c03999301a7066099075111064db03bcc839749bca938973",
+      "model_sha256": "5443e398454cfec8aba1b732850ab188420420b92939b00a45051efb11e1b85a",
+      "native_trace_sha256": "439542c911c38ec181f68a6e292266e6d750219d22538c194fb26e5c41b9037d",
+      "submitted_video": "SA_05_scenario_0060.mp4",
+      "submitted_video_sha256": "df3d3a6eabccb407b3b527ecc8e2da842c46beef15bbc4ae90482acba05af72c",
+      "safety_equal": true,
+      "fps": 20,
+      "seconds": 18.0
+    },
+    {
+      "track": "ma",
+      "episode": 36,
+      "scene_sha256": "6483f1abdae327d0f35318f86003d395b7275d236f56a82eeec75403c646c44c",
+      "model_sha256": "6b50244908b764ce53f113f0cf550d50686e9aa6dd5ac842e58d85d29a27a934",
+      "native_trace_sha256": "4c50e7a3e1f1e65d188a8fa720b813a5445073ef6ae25380f29676a3ace4cbf7",
+      "submitted_video": "MA_01_scenario_0036.mp4",
+      "submitted_video_sha256": "3517679a2a2fa0319e5c2d61358a4bd5fd15e3e5c3b65ef52fab8820fad43983",
+      "safety_equal": true,
+      "fps": 20,
+      "seconds": 18.0
+    },
+    {
+      "track": "ma",
+      "episode": 40,
+      "scene_sha256": "aa63548943e0c6ff95dfb40114eb09222f4c5938490e3d048aa878cd1af8afbc",
+      "model_sha256": "6b50244908b764ce53f113f0cf550d50686e9aa6dd5ac842e58d85d29a27a934",
+      "native_trace_sha256": "24a8e4df90a5ac2fc423c396bc0cd3fedcf513da183a058f3d383eaefa527a72",
+      "submitted_video": "MA_02_scenario_0040.mp4",
+      "submitted_video_sha256": "069f82aa1baa74b74f449b9d308ccf2f47093860a41f230798e5c7e928b28553",
+      "safety_equal": true,
+      "fps": 20,
+      "seconds": 18.0
+    },
+    {
+      "track": "ma",
+      "episode": 37,
+      "scene_sha256": "9476ed2b48dbdaf914183abd629640d6b558d938f0a9dea61317e9f6aa8dd2bf",
+      "model_sha256": "6b50244908b764ce53f113f0cf550d50686e9aa6dd5ac842e58d85d29a27a934",
+      "native_trace_sha256": "c032eb65686ca110777d5146e72128d0f0595d8bd145ed6a5de192344aaa7072",
+      "submitted_video": "MA_03_scenario_0037.mp4",
+      "submitted_video_sha256": "9c18e7978f1431307013b885cbcadbbb1c8c00c09876f4701f7e00d7c8ca9b78",
+      "safety_equal": true,
+      "fps": 20,
+      "seconds": 18.0
+    },
+    {
+      "track": "ma",
+      "episode": 8,
+      "scene_sha256": "b3da28a28c1e955a7e2a70d8ee7458e09b7cc730cd2c60a3275bbe154054877a",
+      "model_sha256": "6b50244908b764ce53f113f0cf550d50686e9aa6dd5ac842e58d85d29a27a934",
+      "native_trace_sha256": "4690b3afd9f9101bdf6e37fef8e5d891b0beb690b6243199fd1f7fc72a71d828",
+      "submitted_video": "MA_04_scenario_0008.mp4",
+      "submitted_video_sha256": "3dde8f8279bfe5faeb5a67215c21d8a999ba14cce7f0a429d77b934ddb2a0d90",
+      "safety_equal": true,
+      "fps": 20,
+      "seconds": 18.0
+    },
+    {
+      "track": "ma",
+      "episode": 20,
+      "scene_sha256": "35d092fcb2958350c5348333fb106680a04f7ed549675887b2680b059342fbe1",
+      "model_sha256": "6b50244908b764ce53f113f0cf550d50686e9aa6dd5ac842e58d85d29a27a934",
+      "native_trace_sha256": "5596a5add783b6792029e610247630c48e77bcfff7c8b8454590c8d5724f30ad",
+      "submitted_video": "MA_05_scenario_0020.mp4",
+      "submitted_video_sha256": "89388f4cd30ab8663dcf641111d488b25a8e4ae6c7f77fe0abedf9dc39a59bfd",
+      "safety_equal": true,
+      "fps": 20,
+      "seconds": 18.0
+    }
+  ],
+  "combined": {
+    "sa": {
+      "file": "SA_demonstration.mp4",
+      "sha256": "42145a6a72e741c719dd78df78461dbdc33b8c7c29357c125e1a549f40a58eff",
+      "distinct_scenarios": 5,
+      "fps": 20,
+      "seconds": 90
+    },
+    "ma": {
+      "file": "MA_demonstration.mp4",
+      "sha256": "1415d289d2599131a22d10f4944e203b89d60be92fb130c1cd5625c8983dd15a",
+      "distinct_scenarios": 5,
+      "fps": 20,
+      "seconds": 90
+    }
+  },
+  "full_decode_evidence": "examples/submitted_video_provenance/verification.json",
+  "note": "Original submitted videos were fully decoded previously; source hashes rechecked during consolidation. Native trace bytes are unchanged. Portable fonts may change rendered pixels."
+}
