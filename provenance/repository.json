@@ -3,7 +3,7 @@
   "name": "ai4realnet-bluesky-final",
   "url": "https://github.com/YuhuiZhai/ai4realnet-bluesky-final",
   "clone_url": "https://github.com/YuhuiZhai/ai4realnet-bluesky-final.git",
-  "private": true,
+  "private": false,
   "repository_id": 1478964294,
   "initial_content_commit": "c67bfe28a1f4152b457a990a6676aece11cc5113",
   "branch": "main",

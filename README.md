@@ -154,9 +154,9 @@ python tests/compare_captures.py --original tests/fixtures/parity/ma/original --
 
 SA matched all 93 candidate pools. MA matched 99 of 100 pools: at 90 simulated seconds, its unchanged time guard stopped after six candidates instead of eight. Both versions selected slot zero. Fixed-input predictions and inference, every selected action, executed native command, one-second trajectory and official metric matched for both full scenarios. This observed match does not remove the general hardware/load limitation.
 
-The standalone repository is [YuhuiZhai/ai4realnet-bluesky-final](https://github.com/YuhuiZhai/ai4realnet-bluesky-final), with private visibility. Its history contains only the consolidated deliverable. Competition submission is a separate action.
+The standalone repository is [YuhuiZhai/ai4realnet-bluesky-final](https://github.com/YuhuiZhai/ai4realnet-bluesky-final), with public visibility. Its history contains only the consolidated deliverable. Competition submission is a separate action.
 
-Clone the repository with an authorized GitHub account:
+Clone the repository:
 
 ```bash
 git clone https://github.com/YuhuiZhai/ai4realnet-bluesky-final.git
