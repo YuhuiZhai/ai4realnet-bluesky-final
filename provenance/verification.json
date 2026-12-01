@@ -34,7 +34,7 @@
   "videos": "All 12 newly rendered MP4s fully decoded at 1920x1080/20fps; combined frames equal concatenated individual clips; five distinct scenes per track. All label bounds checked, previews visually reviewed.",
   "training": "No retraining. Original seeded initialization verified tensor-for-tensor for both tracks; CLI import/help and syntax checks completed. PPO optimization was not executed.",
   "resume_and_collection": "Moved-copy official MA resume skipped the completed scene; collector reconciled native records and references.",
-  "publication": "Standalone local Git repository; no configured remote, no push, no competition submission.",
+  "publication": "Private GitHub target: https://github.com/YuhuiZhai/ai4realnet-bluesky-final. Standalone deliverable history only; no competition submission.",
   "limitations": [
     "Full candidate search is wall-clock bounded; cross-machine execution can vary.",
     "Fresh PyPI installation and Linux/macOS execution were not tested.",

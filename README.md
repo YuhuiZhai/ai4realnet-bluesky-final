@@ -154,20 +154,16 @@ python tests/compare_captures.py --original tests/fixtures/parity/ma/original --
 
 SA matched all 93 candidate pools. MA matched 99 of 100 pools: at 90 simulated seconds, its unchanged time guard stopped after six candidates instead of eight. Both versions selected slot zero. Fixed-input predictions and inference, every selected action, executed native command, one-second trajectory and official metric matched for both full scenarios. This observed match does not remove the general hardware/load limitation.
 
-The local repository is prepared independently of the research project's history. No GitHub publication target is configured and nothing is automatically submitted to the competition. To create a new private remote, replace `OWNER/REPOSITORY` with the intended identity and run:
+The standalone repository is [YuhuiZhai/ai4realnet-bluesky-final](https://github.com/YuhuiZhai/ai4realnet-bluesky-final), with private visibility. Its history contains only the consolidated deliverable. Competition submission is a separate action.
+
+Clone the repository with an authorized GitHub account:
 
 ```bash
-gh repo create OWNER/REPOSITORY --private --source . --remote origin --push
+git clone https://github.com/YuhuiZhai/ai4realnet-bluesky-final.git
+cd ai4realnet-bluesky-final
 ```
 
-For a deliberately public repository use `--public` instead of `--private`. For an already-created empty remote:
-
-```bash
-git remote add origin https://github.com/OWNER/REPOSITORY.git
-git push -u origin main
-```
-
-Do not point `origin` at the upstream simulator repository. No force push is needed.
+The pretrained models are included in the clone. Follow the installation instructions above, then run `python scripts/verify_repository.py` to check all payload hashes.
 
 ## Attribution
 
